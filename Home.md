@@ -2,7 +2,7 @@ Have a look around. There's not much here yet, but that will hopefully change in
 
 ## Contents
 
-- [Introduction to Hooks and Handlers](hooks-and-handlers) is worth reading if you're interested
+- [Introduction to Hooks and Handlers](wiki/hooks-and-handlers) is worth reading if you're interested
   in writing your own modules. It contains:
   * a description of the hooks and handlers mechanism used in MongooseIM and ejabberd to call
     functions and pass data between various modules,
@@ -11,5 +11,5 @@ Have a look around. There's not much here yet, but that will hopefully change in
   * a list of all the available hooks (and a script to extract it from the source of your version
     of MIM/ejabberd).
 
-- [Folsom Metrics](REST-interface-to-folsom-metrics) will give you an overview of the API and data format
+- [Folsom Metrics](wiki/REST-interface-to-folsom-metrics) will give you an overview of the API and data format
   used by the REST metrics interface of MongooseIM.
