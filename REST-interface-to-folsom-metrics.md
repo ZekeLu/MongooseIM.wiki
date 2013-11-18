@@ -10,7 +10,7 @@ Please note that ```{port, PortNumber}``` tuple is optional, however if omitted 
 The interface is compatible with collectd curl_json plugin.
 Data fetched by collectd may be later visualized by tools like Graphite.
 
-An example collectd configuration entry may be as follows:
+An example collectd configuration entry may be as follows. It will fetch all available metrics for a given host.
 ```
 LoadPlugin curl_json
 ...
