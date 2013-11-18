@@ -6,6 +6,31 @@ To enable this feature one must include ```{mod_metrics, [{port, PortNumber}]}``
 
 Please note that ```{port, PortNumber}``` tuple is optional, however if omitted cowboy listener won't start at all.
 
+## collectd integration
+The interface is compatible with collectd curl_json plugin.
+Data fetched by collectd may be later visualized by tools like Graphite.
+
+An example collectd configuration entry may be as follows:
+```
+LoadPlugin curl_json
+...
+<Plugin curl_json>
+    <URL "http://<MONGOOSEIM HOST>:<MONGOOSEIM HTTP LISTENER PORT>/metrics/host/<XMPP HOST>">
+        Instance "mongooseim"
+        <Key "metrics/sessionCount">
+            Type "absolute"
+        </Key>
+        <Key "metrics/*/count">
+            Type "absolute"
+        </Key>
+        <Key "metrics/*/one">
+            Type "absolute"
+        </Key>
+    </URL>
+</Plugin>
+```
+
+
 ## Response format
 
 Currently web-services responses are composed in JSON format with root element containing one or more attributes as response elements.
