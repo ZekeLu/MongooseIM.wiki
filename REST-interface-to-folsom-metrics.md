@@ -1,10 +1,24 @@
 ## Introduction
 
-Commit d1cb990882e5befa52ff571b67c01f4ab308b72d introduces system metrics management by boundary/folsom together with a small REST interface handled by extend/cowboy.
+Commit d1cb990882e5befa52ff571b67c01f4ab308b72d introduces system metrics management by boundary/folsom together with a tiny REST interface handled by extend/cowboy.
 
-To enable this feature one must include ```{mod_metrics, [{port, PortNumber}]}``` in ejabberd.cfg to enable metrics management together with http listener at port ```PortNumber```.
+To enable this feature one must include ```{mod_metrics, []}``` in ejabberd.cfg to enable metrics management.
+Moreover, an adequate endpoint must be included in the cowboy HTTP listener section.
+This is done in the default configuration.
 
-Please note that ```{port, PortNumber}``` tuple is optional, however if omitted cowboy listener won't start at all.
+It may look as follows:
+```
+...
+{ 5280, ejabberd_cowboy, [
+    ...
+    {modules, [
+        %% Modules used here should also be listed in the MODULES section.
+        ...
+        {"localhost", "/metrics", mod_metrics}
+    ]}
+]}
+...
+```
 
 ## collectd integration
 The interface is compatible with collectd curl_json plugin.
@@ -85,7 +99,7 @@ Example response:
 
 ### GET /metrics
 
-Returns ```200 OK`` and two elements:
+Returns ```200 OK``` and two elements:
 
 * "hosts" containing list of XMPP available on the server
 * "metrics" containing list of metrics available on the server.
