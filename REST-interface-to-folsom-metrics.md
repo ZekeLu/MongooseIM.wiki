@@ -2,9 +2,10 @@
 
 Commit d1cb990882e5befa52ff571b67c01f4ab308b72d introduces system metrics management by boundary/folsom together with a tiny REST interface handled by extend/cowboy.
 
-To enable this feature one must include ```{mod_metrics, []}``` in ejabberd.cfg to enable metrics management.
+This feature is included in the default configuration.
+
+In other cases, to enable this feature one must include ```{mod_metrics, []}``` in ejabberd.cfg to enable metrics management.
 Moreover, an adequate endpoint must be included in the cowboy HTTP listener section.
-This is done in the default configuration.
 
 It may look as follows:
 ```
