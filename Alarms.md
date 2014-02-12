@@ -18,7 +18,7 @@ alarms_server:start().
 Useful links:
 
 - [Unused alarm server from our dependencies](https://github.com/chrzaszcz/alarms/blob/master/src/alarms_server.erl)
-- [RabbitMQ's version ofalarm_handler](https://github.com/rabbitmq/rabbitmq-server/blob/master/src/rabbit_alarm.erl)
+- [RabbitMQ's version of alarm_handler](https://github.com/rabbitmq/rabbitmq-server/blob/master/src/rabbit_alarm.erl)
 - [Monitor free memory](https://github.com/rabbitmq/rabbitmq-server/blob/master/src/vm_memory_monitor.erl)
 - [Ten things to monitor by bitly](http://word.bitly.com/post/74839060954/ten-things-to-monitor) and [comments](https://news.ycombinator.com/item?id=7212935)
   
