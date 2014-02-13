@@ -205,12 +205,12 @@ get_sm_features(Acc, _From, _To, "", _Lang) ->
             end,
     {result, Feats ++ [?NS_FEATURE_MSGOFFLINE]};
 
-    get_sm_features(_Acc, _From, _To, ?NS_FEATURE_MSGOFFLINE, _Lang) ->
-        %% override all lesser features...
-        {result, []};
+get_sm_features(_Acc, _From, _To, ?NS_FEATURE_MSGOFFLINE, _Lang) ->
+    %% override all lesser features...
+    {result, []};
 
-    get_sm_features(Acc, _From, _To, _Node, _Lang) ->
-        Acc.
+get_sm_features(Acc, _From, _To, _Node, _Lang) ->
+    Acc.
 ```
 
 `store_packet/3` is not folded over - the arity of the handler matches
