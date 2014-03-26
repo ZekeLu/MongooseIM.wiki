@@ -1,8 +1,8 @@
 1. Get to know MongooseIM
 
--- Overview
+- Overview
 
--- Architecture 
+- Architecture 
 
 
 (…)
