@@ -1,10 +1,10 @@
 1. Get to know MongooseIM
 - Overview
-- Architecture [Michał Piotrowski, Katarzyna Kraus]
+- Architecture 
 (…)
 
 2. Getting started:
-- installation [Michał Tomczuk, Tomasz Kowal]
+- installation 
 (sections for Mac, Linux, Windows, et cetera)
 - configuration
 
