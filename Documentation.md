@@ -8,8 +8,11 @@
 (…)
 
 2. Getting started:
+
 - installation 
+
 (sections for Mac, Linux, Windows, et cetera)
+
 - configuration
 
 3. Managing a MongooseIM server
