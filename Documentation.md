@@ -1,6 +1,10 @@
 1. Get to know MongooseIM
+
 -- Overview
+
 -- Architecture 
+
+
 (…)
 
 2. Getting started:
