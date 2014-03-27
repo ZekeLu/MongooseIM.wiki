@@ -6,7 +6,7 @@
     **Architecture**
 
     MongooseIM brings configurability, scalability and fault-tolerance to the core XMPP feature - routing messages. 
-It’s architecture is based on a set of pluggable modules enabling different features including:
+Its architecture is based on a set of pluggable modules enabling different features including:
 
     - Websockets
 
