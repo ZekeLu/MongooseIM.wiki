@@ -40,7 +40,7 @@ Basic MongooseIM session storage is handled in Mnesia but using Redis is also po
 
 ## Deployment and managing
 
-MongooseIM can be deployed for a number of scenarios fitting customer needs. The default installation setup consists of a singe MongooseIM node using Mnesia, so it does not require any additional services. This primary system is sufficient for fast deployment and connecting XMPP clients.
+MongooseIM can be deployed for a number of scenarios fitting customer needs. The default installation setup consists of a single MongooseIM node using Mnesia, so it does not require any additional services. This primary system is sufficient for fast deployment and connecting XMPP clients.
 
 A more scalable solution would be deploying MongooseIM with an external database for persistent data. Such installation setup requires a cluster of MongooseIM nodes, an external database and a load balancer to manage the traffic from the client applications.
 If deployed on a 16 GB RAM machine with at least 4 cores a single MongooseIM node can handle 200-300 K online users.
