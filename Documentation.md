@@ -2,10 +2,11 @@
 
 ## Overview
 
+MongooseIM (previously esl-ejabberd) is Erlang Solutions' robust and efficient XMPP server aimed at large installations. Specifically designed for enterprise purposes, it is fault-tolerant, can utilize resources of multiple clustered machines and easily scale in need of more capacity (by just adding a box/VM). It provides support for WebSockets and reimplemented BOSH.
 ## Architecture
 
 MongooseIM brings configurability, scalability and fault-tolerance to the core XMPP feature - routing messages. 
-It’s architecture is based on a set of pluggable modules enabling different features including:
+Its architecture is based on a set of pluggable modules enabling different features including:
 
 -   Websockets
 
