@@ -50,7 +50,7 @@ If the service requires a cluster of more than 10 nodes, we recommend using Redi
 
 MongooseIM allows connecting different clusters as parts of larger systems. This feature is utilised in geo-localised services handling massive traffic from all-over the world.
 
-MongooseIM gathers over 40 different XMPP related metrics allowing close monitoring of what happens inside the nodes. To manage the users, rosters, messages and general settings, we provided a command-line tool mongooseimctl.
+MongooseIM gathers over 40 different XMPP related metrics allowing close monitoring of what happens inside the nodes. To manage the users, rosters, messages and general settings, we provide a command-line tool mongooseimctl.
 General knowledge of Erlang and XMPP allows complete control over the system and its components.
 
 # Getting started
