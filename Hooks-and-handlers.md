@@ -172,10 +172,10 @@ Let's compare `store_packet/3` and `get_sm_features/5`:
 
 ```erlang
 store_packet(From, To, Packet) ->
-    Type = xml:get_tag_attr_s("type", Packet),
+    Type = xml:get_tag_attr_s(<<"type">>, Packet),
     if
-        (Type /= "error") and (Type /= "groupchat") and
-        (Type /= "headline") ->
+        (Type /= <<"error">>) and (Type /= <<"groupchat">>) and
+        (Type /= <<"headline">>) ->
             case check_event_chatstates(From, To, Packet) of
                 true ->
                     #jid{luser = LUser, lserver = LServer} = To,
@@ -198,7 +198,7 @@ store_packet(From, To, Packet) ->
     end.
 
 
-get_sm_features(Acc, _From, _To, "", _Lang) ->
+get_sm_features(Acc, _From, _To, <<"">>, _Lang) ->
     Feats = case Acc of
                 {result, I} -> I;
                 _ -> []
@@ -437,15 +437,15 @@ never_run_handler(Acc, Number) ->
 The module is intended to be used from the shell for educational purposes:
 
 ```erlang
-(ejabberd@localhost)1> gen_mod:is_loaded("localhost", mod_hook_example).
+(ejabberd@localhost)1> gen_mod:is_loaded(<<"localhost">>, mod_hook_example).
 false
-(ejabberd@localhost)2> gen_mod:start_module("localhost", mod_hook_example, [no_opts]).
+(ejabberd@localhost)2> gen_mod:start_module(<<"localhost">>, mod_hook_example, [no_opts]).
 ok
-(ejabberd@localhost)3> gen_mod:is_loaded("localhost", mod_hook_example).
+(ejabberd@localhost)3> gen_mod:is_loaded(<<"localhost">>, mod_hook_example).
 true
 (ejabberd@localhost)4> ejabberd_loglevel:set_custom(mod_hook_example, 4).
 {module,ejabberd_logger}
-(ejabberd@localhost)5> mod_hook_example:run_custom_hook("localhost").
+(ejabberd@localhost)5> mod_hook_example:run_custom_hook(<<"localhost">>).
 ok
 (ejabberd@localhost)6>
 =INFO REPORT==== 30-Oct-2013::15:33:36 ===
@@ -463,13 +463,13 @@ I(<0.47.0>:mod_hook_example:44) : Stopping handler
 =INFO REPORT==== 30-Oct-2013::15:33:36 ===
 I(<0.47.0>:mod_hook_example:31) : Final hook result: 9
 
-(ejabberd@localhost)6> mod_hook_example:run_custom_hook("another-domain").
+(ejabberd@localhost)6> mod_hook_example:run_custom_hook(<<"another-domain">>).
 ok
 (ejabberd@localhost)7>
 =INFO REPORT==== 30-Oct-2013::15:33:41 ===
 I(<0.47.0>:mod_hook_example:31) : Final hook result: 5
 
-(ejabberd@localhost)7> gen_mod:stop_module("localhost", mod_hook_example).
+(ejabberd@localhost)7> gen_mod:stop_module(<<"localhost">>, mod_hook_example).
 {atomic,ok}
 (ejabberd@localhost)8>
 ```
@@ -605,9 +605,9 @@ the same domain, the flow of the message through the system is as follows:
     by `ejabberd_router` to determine the route:
 
     ```erlang
-        (ejabberd@localhost)2> ets:tab2list(route).
-        [{route,"localhost",<0.219.0>,{apply,ejabberd_local,route}},
-         {route,"pubsub.localhost",<0.256.0>,undefined}]
+    (ejabberd@localhost)2> ets:tab2list(route).
+    [{route,<<"localhost">>,<0.219.0>,{apply,ejabberd_local,route}},
+     {route,<<"pubsub.localhost">>,<0.256.0>,undefined}]
     ```
 
     Here we see that for domain "localhost" the action to take
