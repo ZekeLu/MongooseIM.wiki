@@ -606,13 +606,15 @@ the same domain, the flow of the message through the system is as follows:
 
     ```erlang
     (ejabberd@localhost)2> ets:tab2list(route).
-    [{route,<<"localhost">>,<0.219.0>,{apply,ejabberd_local,route}},
-     {route,<<"pubsub.localhost">>,<0.256.0>,undefined}]
+    [{route,<<"vjud.localhost">>,
+            {apply_fun,#Fun<ejabberd_router.2.123745223>}},
+     {route,<<"muc.localhost">>,
+            {apply_fun,#Fun<mod_muc.2.63726579>}},
+     {route,<<"localhost">>,{apply,ejabberd_local,route}}]
     ```
 
     Here we see that for domain "localhost" the action to take
-    is just to call a local function instead of passing a message
-    to a (possibly remote) process.
+    is to call `ejabberd_local:route()`.
 
 6.  `ejabberd_local` routes the stanza to `ejabberd_sm` given it's
     got at least a bare JID as the recipient.
