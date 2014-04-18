@@ -63,7 +63,7 @@ which would require a different action to be taken at the same point.
 Thanks to loose coupling and `ejabberd_hooks` it's possible
 to turn off `mod_offline` and turn on `mod_mam` without changing
 a single line of code in `ejabberd_sm`.
-The only required change is to the configuration (apart from depolying
+The only required change is to the configuration (apart from deploying
 the new module) which can even be performed at runtime - without
 restarting the server.
 
