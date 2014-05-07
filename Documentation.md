@@ -106,12 +106,10 @@ Registered users adding an existing account to Adium should enter the MongooseIM
 
 ##### Command line
 
-You can register a user with the `mongooseimctl` utility:
-
+You can register a user with the `mongooseimctl` utility:  
 `mongooseimctl register user domain password`
 
-For example:
-
+For example:  
 `mongooseimctl register user1 localhost GJ9TuHq8`
 
 #### Domains
