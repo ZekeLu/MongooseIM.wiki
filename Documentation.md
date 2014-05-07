@@ -57,42 +57,36 @@ General knowledge of Erlang and XMPP allows complete control over the system and
 
 ## Installation 
 
-# Getting started with MongooseIM on Mac OS X
-
-MongooseIM is a robust and efficient XMPP server aimed at large installations. Specifically designed for enterprise purposes, it is fault-tolerant, can utilise the resources of multiple clustered machines, and easily scale when more capacity is required (by simply adding a box or VM). It provides support for WebSockets and reimplemented BOSH.
+### Getting started with MongooseIM on Mac OS X
 
 This short guide will show you how to compile MongooseIM from source code on Mac OS X, and get users chatting right away.
 
-## Before you start
+#### Before you start
 MongooseIM is supported on Mac OS X 10.6.8 and later. Before you can compile and run MongooseIM, you also need the following to be installed on your system. An easy way to install some of the packages is by using a package manager, such as Homebrew (see [http://brew.sh]) – the Homebrew commands are provided here.
 
 * Gnu Make and GCC (the GNU Compiler Collection). To ensure that these are installed, you can install the Command Line Tools for Xcode, available via Xcode or from the Apple Developer website.
 * Git – `brew install git`
 * Erlang /OTP R15B or higher – `brew install erlang`
 
-## Installation
+#### Installation
 To build and install MongooseIM from source code, do the following:
+
 1. Clone the Git repository: `git clone https://github.com/esl/MongooseIM.git`
 2. Go to your MongooseIM directory.
 3. Run the following commands: `make`, and then `make rel`
 
-# Running MongooseIM
+#### Running MongooseIM
 From your MongooseIM directory, go to the release directory: `cd rel/mongooseim`
-
 To start the MongooseIM server, run the following command: `bin/mongooseim start`
-
 To verify that MongooseIM is running, enter the following: `bin/mongooseim ping`
-
 If the response is `pong`, then MongooseIM is running.
-
 To connect to the MongooseIM console after starting the server: `bin/mongooseim debug`
-
 Alternatively, you can also run the server in interactive mode: `bin/mongooseim live`
 
-## Registering a user
+#### Registering a user
 The default XMPP domain served by MongooseIM right after installation is `localhost`. Users on a different computer can register using the server’s IP address.
 
-### Adium
+##### Adium
 1. Launch Adium. If the Adium Setup Assistant opens, close it.
 2. In the **Adium** menu, select **Preferences**, and then select the **Accounts** tab.
 3. Click the **+** button and select **XMPP (Jabber)**.
@@ -102,19 +96,19 @@ The default XMPP domain served by MongooseIM right after installation is `localh
 After registration, the user will connect automatically.
 Registered users adding an existing account to Adium should enter the MongooseIM server’s IP address in the **Connect Server** field on the **Options** tab.
 
-### Command line
+##### Command line
 You can register a user with the `mongooseimctl` utility:
 `mongooseimctl register `_user domain password_
 
 For example:
 `mongooseimctl register user1 localhost GJ9TuHq8`
 
-## Domains
+#### Domains
 To use your system’s domain name instead of localhost, edit the MongooseIM configuration file named **ejabberd.cfg** and find the line that contains the following: `{hosts ["localhost"] }.` Replace localhost with your domain name, for example: `{hosts, ["example.org"] }.` Save the configuration file and restart the MongooseIM server. A user’s Jabber ID will then use the domain instead of localhost, for example: `user1@example.org`
 
 You can also configure multiple domains for one server: `{hosts, ["example1.org", "example2.org"] }.`
 
-## Get chatting!
+#### Get chatting!
 Users that are registered on your server can now add their accounts in a chat application like Adium (specifying either the server’s IP address or domain name), add each other as contacts, and start chatting.
 
 ## Configuration
