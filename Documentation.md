@@ -101,7 +101,10 @@ The default XMPP domain served by MongooseIM right after installation is `localh
 2. In the **Adium** menu, select **Preferences**, and then select the **Accounts** tab.
 3. Click the **+** button and select **XMPP (Jabber)**.
 4. Enter a Jabber ID (for example, “user1@localhost”) and password, and then click **Register New Account**.
-5. In the **Server** field, enter `localhost`, or the MongooseIM server’s IP address (users registering from a different computer), and then click **Request New Account**.
+5. In the **Server** field, enter the following:
+	* Users registering on the computer on which MongooseIM is running: `localhost`
+	* Users registering from a different computer: the MongooseIM server’s IP address
+6. Click **Request New Account**.
 
 After registration, the user will connect automatically.
 
@@ -111,7 +114,7 @@ Registered users adding an existing account to Adium should enter the MongooseIM
 
 You can register a user with the `mongooseimctl` utility:
 
-`mongooseimctl register `_user domain password_
+`mongooseimctl register user domain password`
 
 For example:
 
