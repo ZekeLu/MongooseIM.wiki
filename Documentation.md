@@ -62,7 +62,7 @@ General knowledge of Erlang and XMPP allows complete control over the system and
 This short guide will show you how to compile MongooseIM from source code on Mac OS X, and get users chatting right away.
 
 #### Before you start
-MongooseIM is supported on Mac OS X 10.6.8 and later. Before you can compile and run MongooseIM, you also need the following to be installed on your system. An easy way to install some of the packages is by using a package manager, such as Homebrew (see [http://brew.sh]) – the Homebrew commands are provided here.
+MongooseIM is supported on Mac OS X 10.6.8 and later. Before you can compile and run MongooseIM, you also need the following to be installed on your system. An easy way to install some of the packages is by using a package manager, such as [Homebrew](http://brew.sh) – the Homebrew commands are provided here.
 
 * Gnu Make and GCC (the GNU Compiler Collection). To ensure that these are installed, you can install the Command Line Tools for Xcode, available via Xcode or from the Apple Developer website.
 * Git – `brew install git`
