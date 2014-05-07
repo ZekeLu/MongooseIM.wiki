@@ -79,17 +79,11 @@ To build and install MongooseIM from source code, do the following:
 
 #### Running MongooseIM
 
-From your MongooseIM directory, go to the release directory: `cd rel/mongooseim`
-
-To start the MongooseIM server, run the following command: `bin/mongooseim start`
-
-To verify that MongooseIM is running, enter the following: `bin/mongooseim ping`
-
-If the response is `pong`, then MongooseIM is running.
-
-To connect to the MongooseIM console after starting the server: `bin/mongooseim debug`
-
-Alternatively, you can also run the server in interactive mode: `bin/mongooseim live`
+* From your MongooseIM directory, go to the release directory:  `cd rel/mongooseim`
+* To start the MongooseIM server, run the following command:  `bin/mongooseim start`
+* To verify that MongooseIM is running, enter the following:  `bin/mongooseim ping` \\ If the response is `pong`, then MongooseIM is running.
+* To connect to the MongooseIM console after starting the server:  `bin/mongooseim debug`
+* Alternatively, you can also run the server in interactive mode:  `bin/mongooseim live`
 
 #### Registering a user
 
