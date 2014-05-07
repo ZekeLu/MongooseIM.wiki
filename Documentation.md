@@ -71,9 +71,11 @@ MongooseIM is supported on Mac OS X 10.6.8 and later. Before you can compile and
 #### Installation
 To build and install MongooseIM from source code, do the following:
 
-1. Clone the Git repository: `git clone https://github.com/esl/MongooseIM.git`
+1. Clone the Git repository:  `git clone https://github.com/esl/MongooseIM.git`
 2. Go to your MongooseIM directory.
-3. Run the following commands: `make`, and then `make rel`
+3. Run the following commands:
+	1. `make`
+	2. `make rel`
 
 #### Running MongooseIM
 From your MongooseIM directory, go to the release directory: `cd rel/mongooseim`
