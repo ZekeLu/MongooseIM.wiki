@@ -118,15 +118,14 @@ For example:
 
 To use your system’s domain name instead of localhost, edit the MongooseIM configuration file named **ejabberd.cfg** and find the line that contains the following: `{hosts ["localhost"] }.` Replace localhost with your domain name, for example: `{hosts, ["example.org"] }.` Save the configuration file and restart the MongooseIM server. A user’s Jabber ID will then use the domain instead of localhost, for example: `user1@example.org`
 
-You can also configure multiple domains for one server: `{hosts, ["example1.org", "example2.org"] }.`
+You can also configure multiple domains for one server:
+`{hosts, ["example1.org", "example2.org"] }.`
 
 #### Get chatting!
 
 Users that are registered on your server can now add their accounts in a chat application like Adium (specifying either the server’s IP address or domain name), add each other as contacts, and start chatting.
 
 ## Configuration
-
-(things, things, things)
 
 ## Security
 
