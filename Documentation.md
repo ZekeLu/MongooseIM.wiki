@@ -141,7 +141,7 @@ Environment configuration
 To handle large traffic some of the system variables need to be tuned. Number one on that list is the maximum number of file descriptors which by default it is set to 1024. Each MongooseIM connection consumes ~1 file descriptor so the default value will not suffice for larger installations - when it is exceeded, emfile errors will appear in logs.
 
 To check the current limit execute: `ulimit -n`.
-To list all lmits `ulimit -a`.
+To list all lmits execute `ulimit -a`.
 
 
 In the example below we set limits for an ejabberd user. To increase the limit the following entries should be added in `/etc/security/limits.conf`:
