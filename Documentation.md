@@ -130,5 +130,175 @@ Users that are registered on your server can now add their accounts in a chat ap
 ## Security
 
 ## Clustering
+Clustering
+====
+
+Environment configuration
+---
+
+### File descriptors
+
+To handle large traffic some of the system variables need to be tuned. Number one on that list is the maximum number of file descriptors which by default it is set to 1024. Each MongooseIM connection consumes ~1 file descriptor so the default value will not suffice for larger installations - when it is exceeded, emfile errors will appear in logs.
+
+To check the current limit execute: `ulimit -n` or to list all lmits `ulimit -a`.
+
+
+In the example below we set limits for an ejabberd user. To increase the limit the following entries should be added in `/etc/security/limits.conf`:
+
+> ejabberd   soft   nofile   1000000
+
+> ejabberd   hard   nofile   1000000
+
+If you are using **Ubuntu** all `/etc/pam.d/common-session*` files should include
+`session required pam_limits.so`.
+
+
+### vm.args and vars.config
+
+Before making a release some values in `rel/files/vm.args' have to be changed. When using an SSL connection we advise to increase ERL_MAX_PORTS to 350000. This value
+specifies how many ports (files, drivers, sockets etc) can be used by Erlang VM.
+Be cautious - it preallocates some structures inside VM and will have impact on memory usage. We suggest 350000 for 100K users when using an ssl connection or 250000 in other cases.
+
+To check how memory consumption changes depending on ERL_MAX_PORTS use the following command:
+`env ERL_MAX_PORTS=[given value] erl -noinput -eval 'io:format("~p~n",[erlang:memory(system)]).' -s erlang halt`
+
+Another change you need to make when building a MongooseIM cluster is setting the -sname. To do it just set node_name in `rel/vars.config` with node's hostname, which **must** be resolvable on other nodes in the cluster.
+
+### Port range
+
+To connect to other nodes a freshly started node uses a port from the range `inet_dist_listen_min` to `inet_dist_listen_max`.
+To enable this, add the following line to the `vm.args` file:
+
+`-kernel inet_dist_listen_min 50000 inet_dist_listen_max 50010`
+Make sure that the range you set provides enough ports for all the nodes in the cluster.
+
+Remember to keep an epmd port open (port 4369) if any firewall restrictions are required.
+Epmd keeps track of which erlang node is using which ports on the local machine.
+
+
+Load Balancing
+---
+
+### Elastic Load balancer
+
+We do not recommend using ELB. Many of our users reported it to prematurely drop connections, especially when using BOSH. All known AWS installations are using custom load balancing solutions for XMPP.
+
+### DNS based load balancing
+
+Load balancing can be performed on a DNS level. A DNS response can have a number of IP addresses that can be returned to the client side in a random order. 
+
+On the AWS stack this type of balancing is provided by Route53. The description of their service can be found at:
+http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/WeightedResourceRecordSets.html
+
+### Software load balancer
+
+A good examples of load balancing on the application layer are HAProxy and Nginx. 
+
+### Other
+The approaches described above can be mixed - we can use dns load balancing to pick a
+software load balancer which will select one of the nodes.
+
+
+Connecting nodes
+---
+
+Checklist:
+- working directory `rel/mongooseim`
+- the same cookie across all nodes (vm.args -setcookie parameter)
+- each node should be able to ping other nodes using its sname
+   (ex. `net_adm:ping(mongoose@localhost)`)
+- no mnesia files - no `Mnesia.mongooseim@localhost` directory in cwd on new node's release
+
+### Initial node
+
+start erlang shell  `-sname mongooseim@node1 -setcookie ejabberd`
+
+     mnesia:start().
+     mnesia:change_table_copy_type(schema, node(), disc_copies).
+     [mnesia:change_table_copy_type(Tab, node(), ram_copies) ||
+        Tab <- [acl,config,iq_response,local_config,node,route,s2s,
+                      session,sm_session,sql_pool]].
+
+Exit shell and start MongooseIM using `mongoosectl start/live`
+
+### New  node
+
+start erlang shell  `-sname mongooseim@node2 -setcookie ejabberd`
+
+    mnesia:start().
+    OtherNode = 'mongooseim@node1'.
+    {ok, [OtherNode]} = mnesia:change_config(extra_db_nodes, [OtherNode]),
+    mnesia:change_table_copy_type(schema, node(), disc_copies).
+    [mnesia:add_table_copy(Tab, node(), ram_copies) ||
+        Tab <- [acl,config,iq_response,local_config,node,route,s2s,
+                      session,sm_session,sql_pool]].
+
+Exit shell and start MongooseIM using `mongoosectl start/live`
+
+### Remove node
+
+To remove a node connect to a different one and use `mongoosectl debug`
+
+    DeadNode = 'mongooseim@node2'.
+    mnesia:del_table_copy(schema, DeadNode).
+
+
+### Verification
+
+`mongooseimctl mnesia info` should print
+
+    running db nodes   = [mongooseim@node1, mongooseim@node2]
+
+### Notes
+
+Mnesia table list (passed to add_table_copy) depends on the configuration - especially on the modules used. 
+
+
+Logs
+---
+
+It is a good idea to store logs in one centralized place when working in a clustered environment.
+MongooseIM uses Lager logging framework. Its backend can be easy replaced.
+Some of the recommended backends are https://github.com/basho/lager_syslog to use syslog and https://github.com/mhald/lager_logstash_backend for logstash http://logstash.net/
+
+To change the backend you have to edit `rel/files/app.config`. Before that you need
+to add the backend to deps in `rebar.config` file:
+
+    {lager_syslog, ".*", {git, "git://github.com/basho/lager_syslog.git"}},
+
+and execute:
+
+    ./rebar get-deps
+
+The following entry to rel/reltool.config has to be added
+
+    {app, lager_syslog, [{incl_cond, include}]},
+
+
+Monitoring
+---
+
+### graphite-collectd
+
+
+To monitor MongooseIM during load testing we recommend the following open source applications:
+
+- Graphite (http://graphite.wikidot.com/) is used for data presentation 
+- collectd (http://collectd.org/) is a daemon running on monitored nodes capturing data related to CPU and Memory usage, IO etc. 
+
+### mod_metrics
+
+It provides REST interface for Mongoose's metrics, so it can be easily integrated
+with other services.
+
+You can read more about it here:
+
+https://github.com/esl/MongooseIM/wiki/REST-interface-to-folsom-metrics
+
+### Wombat OAM
+
+WombatOAM is an operations and maintenance framework for Erlang based systems. Its Web Dashboard displays this data in an aggregated manner and provides interfaces to feed the data to other OAM tools such as Graphite, Nagios or Zabbix.
+For more information see:
+https://www.erlang-solutions.com/products/wombat
 
 ## Debugging
