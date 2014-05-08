@@ -195,7 +195,7 @@ http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/WeightedResourceRecordS
 A good examples of load balancing on the application layer are HAProxy and Nginx. 
 
 ### Other
-The approaches described above can be mixed - we can use dns load balancing to pick a
+The approaches described above can be mixed - we can use DNS load balancing to pick a
 software load balancer which will select one of the nodes.
 
 
@@ -211,7 +211,7 @@ Checklist:
 
 ### Initial node
 
-start erlang shell  `-sname mongooseim@node1 -setcookie ejabberd`
+Start erlang shell  `-sname mongooseim@node1 -setcookie ejabberd`
 
      mnesia:start().
      mnesia:change_table_copy_type(schema, node(), disc_copies).
@@ -223,7 +223,7 @@ Exit shell and start MongooseIM using `mongoosectl start/live`
 
 ### New  node
 
-start erlang shell  `-sname mongooseim@node2 -setcookie ejabberd`
+Start erlang shell  `-sname mongooseim@node2 -setcookie ejabberd`
 
     mnesia:start().
     OtherNode = 'mongooseim@node1'.
@@ -237,7 +237,7 @@ Exit shell and start MongooseIM using `mongoosectl start/live`
 
 ### Remove node
 
-To remove a node connect to a different one and use `mongoosectl debug`
+To remove a node, connect to a different one and use `mongoosectl debug`
 
     DeadNode = 'mongooseim@node2'.
     mnesia:del_table_copy(schema, DeadNode).
@@ -258,8 +258,11 @@ Logs
 ---
 
 It is a good idea to store logs in one centralized place when working in a clustered environment.
-MongooseIM uses Lager logging framework. Its backend can be easy replaced.
-Some of the recommended backends are https://github.com/basho/lager_syslog to use syslog and https://github.com/mhald/lager_logstash_backend for logstash http://logstash.net/
+MongooseIM uses Lager - the logging framework. Its backend can be easy replaced.
+Some of the recommended backends are:
+
+- https://github.com/basho/lager_syslog to use syslog and 
+- https://github.com/mhald/lager_logstash_backend for logstash (http://logstash.net/).
 
 To change the backend you have to edit `rel/files/app.config`. Before that you need
 to add the backend to deps in `rebar.config` file:
