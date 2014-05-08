@@ -130,7 +130,6 @@ Users that are registered on your server can now add their accounts in a chat ap
 ## Security
 
 ## Clustering
-Clustering
 ====
 
 Environment configuration
@@ -138,7 +137,7 @@ Environment configuration
 
 ### File descriptors
 
-To handle large traffic some of the system variables need to be tuned. Number one on that list is the maximum number of file descriptors which by default it is set to 1024. Each MongooseIM connection consumes ~1 file descriptor so the default value will not suffice for larger installations - when it is exceeded, emfile errors will appear in logs.
+To handle large traffic some of the system variables need to be tuned. Number one on that list is the maximum number of file descriptors which by default is set to 1024. Each MongooseIM connection consumes ~1 file descriptor, so the default value will not suffice for larger installations - when it is exceeded, emfile errors will appear in logs.
 
 To check the current limit execute: `ulimit -n`.
 To list all lmits execute `ulimit -a`.
@@ -158,7 +157,7 @@ If you are using **Ubuntu** all `/etc/pam.d/common-session*` files should includ
 
 Before making a release some values in `rel/files/vm.args' have to be changed. When using an SSL connection we advise to increase ERL_MAX_PORTS to 350000. This value
 specifies how many ports (files, drivers, sockets etc) can be used by Erlang VM.
-Be cautious - it preallocates some structures inside VM and will have impact on memory usage. We suggest 350000 for 100K users when using an ssl connection or 250000 in other cases.
+Be cautious - it preallocates some structures inside the VM and will have impact on memory usage. We suggest 350000 for 100K users when using an ssl connection or 250000 in other cases.
 
 To check how memory consumption changes depending on ERL_MAX_PORTS use the following command:
 `env ERL_MAX_PORTS=[given value] erl -noinput -eval 'io:format("~p~n",[erlang:memory(system)]).' -s erlang halt`
