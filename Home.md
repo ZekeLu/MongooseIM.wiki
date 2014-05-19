@@ -13,6 +13,8 @@ Have a look around. We're currently intensively working on improving MongooseIM 
 
 - [[Security]]
 
+- [[Debugging]]
+
 - Clustering
   - [[Cluster configuration and node management]]
   - [[Logging & monitoring]]
