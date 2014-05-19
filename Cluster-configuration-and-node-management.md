@@ -77,15 +77,8 @@ Checklist:
 
 ### Initial node
 
-Start erlang shell  `-sname mongooseim@node1 -setcookie ejabberd`
-
-     mnesia:start().
-     mnesia:change_table_copy_type(schema, node(), disc_copies).
-     [mnesia:change_table_copy_type(Tab, node(), ram_copies) ||
-        Tab <- [acl,config,iq_response,local_config,node,route,s2s,
-                      session,sm_session,sql_pool]].
-
-Exit shell and start MongooseIM using `mongoosectl start/live`
+There is no action required on the initial node. 
+Just start MongooseIM using `mongoosectl start` or `mongoosectl live`
 
 ### New  node
 
