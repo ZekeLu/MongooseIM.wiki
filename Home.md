@@ -9,7 +9,10 @@ Have a look around. We're currently intensively working on improving MongooseIM 
   * perform basic configuration
   * use main administration script: `mongooseim`
 
-- [[Configuration]]
+- Configuration
+  * [[Basic configuration]]
+  * [[Advanced configuration]]
+    * [[Everything about LDAP]]
 
 - [[Security]]
 
