@@ -1,4 +1,4 @@
-For advanced configuration the files: `ejabberd.cfg`, `vm.args` and `app.config` are used. First one contains all pure XMPP settings, the second affects Erlang VM behaviour (performance tuning, node name) and the last one usually has to be modified to change low-level logging parameters. Since you've gotten this far, we assume you're already familiar with Erlang syntax.
+For advanced configuration use the files: `ejabberd.cfg`, `vm.args` and `app.config`. The first one contains all pure XMPP settings, the second affects Erlang VM behaviour (performance tuning, node name) and third usually has to be modified to change low-level logging parameters. Since you've gotten this far, we assume you're already familiar with Erlang syntax.
 
 # ejabberd.cfg
 
@@ -11,8 +11,11 @@ The tuple order is important, unless the no host_config option is set. Retaining
 ## Options
 
 * All options except `hosts`, `host` and `host_config` can be used in `host_config` tuple.
-* There are two kinds of local options - those that are kept separately for each domain in config file (defined inside `host_config`) and the ones local for a node in the cluster.
+
+* There are two kinds of local options - those that are kept separately for each domain in config file (defined inside `host_config`) and the options local for a node in the cluster.
+
 * "global" options are shared by all cluster nodes and all domains.
+
 * "multi" options can be declared multiple times in a row, e.g. one per domain.
 
 * Sections names below correspond with the ones in the file.
