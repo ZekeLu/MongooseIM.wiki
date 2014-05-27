@@ -7,7 +7,7 @@ Have a look around. We're currently working intensively on improving MongooseIM 
 - [Getting started](wiki/Getting-started) is a step-by-step guide on how to:
   * Build MongooseIM on a supported OS
   * Perform basic configuration
-  * Use the main administration script, `mongooseim`
+  * Use the main administration script, `mongooseimctl`
 
 - Configuration
   * [[Basic configuration]]
