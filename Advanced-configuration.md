@@ -229,6 +229,6 @@ Section below describes the default options.
 
 # app.config
 
-A file with Erlang application configuration. By default only Lager config can be found there. Check [Lager's documentation](https://github.com/basho/lager) for more information.
+A file with Erlang application configuration. It can be found in `[MongooseIM root]/rel/files/`. By default only Lager config can be found there. Check [Lager's documentation](https://github.com/basho/lager) for more information.
 
 Here you can change logs location and file names (`file`), rotation strategy (`size` and `count`) and date formatting (`date`). Ignore log level parameters - they are overridden with the value in `ejabberd.cfg`.
