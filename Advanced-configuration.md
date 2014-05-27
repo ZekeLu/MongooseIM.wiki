@@ -209,3 +209,26 @@ The `host_config` allows configuring most options separately for specific domain
 
 * **host_config** (multi, local)
   * **Syntax:** `{host_config, Domain, [ {{add, modules}, [{mod_some, Opts}]}, {access, c2s, [{deny, local}]}, ... ]}.`
+
+# vm.args
+
+This file contains parameters passed directly to the Erlang VM. It can be found in `[MongooseIM root]/rel/files/`.
+
+Section below describes the default options.
+
+## Options
+
+*    `-sname` - Erlang node name. Can be changed to `name`, if necessary
+* `-setcookie` - Erlang cookie. All nodes in a cluster must use the same cookie value.
+* `+K` - Enables kernel polling. It improves the stability when a large number of sockets is opened, but some systems might benefit from disabling it. Might be a subject of individual load testing.
+* `+A 5` - Sets the asynchronous threads number. Async threads improve I/O operations efficiency by relieving scheduler threads of IO waits.
+* `+P 10000000` - Process count limit. This is a maximum allowed number of processes running per node. In general, it should exceed the tripled estimated online user count.
+* `-env ERL_MAX_PORTS 250000` - Open port count. This is a maximum allowed number of ports opened per node. In general, it should exceed the tripled estimated online user count. Keep in mind that increasing this number also increases memory usage by a constant amount, so finding the right balance for it is crucial for every project.
+* `-env ERL_FULLSWEEP_AFTER 2` - affects garbage collection. Reduces memory consumption (forces often full g.c.) at the expense of CPU usage.
+* `-sasl sasl_error_logger false` - MongooseIM's solution for logging is Lager, so SASL error logger is disabled.
+
+# app.config
+
+A file with Erlang application configuration. By default only Lager config can be found there. Check [Lager's documentation](https://github.com/basho/lager) for more information.
+
+Here you can change logs location and file names (`file`), rotation strategy (`size` and `count`) and date formatting (`date`). Ignore log level parameters - they are overridden with the value in `ejabberd.cfg`.
