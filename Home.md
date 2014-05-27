@@ -13,6 +13,7 @@ Have a look around. We're currently working intensively on improving MongooseIM 
   * [[Basic configuration]]
   * [[Advanced configuration]]
     * [[Everything about LDAP]]
+    * [[Listener modules]]
 
 - [[Security]]
 
