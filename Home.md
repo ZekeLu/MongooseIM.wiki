@@ -2,9 +2,9 @@ Have a look around. We're currently working intensively on improving MongooseIM 
 
 ## Contents
 
-- [Get to know MongooseIM](../Get-to-know-MongooseIM) contains the overview of our application, its architecture and deployment strategies.
+- [Get to know MongooseIM](wiki/Get-to-know-MongooseIM) contains the overview of our application, its architecture and deployment strategies.
 
-- [Getting started](../Getting-started) is a step-by-step guide on how to:
+- [Getting started](wiki/Getting-started) is a step-by-step guide on how to:
   * Build MongooseIM on a supported OS
   * Perform basic configuration
   * Use the main administration script, `mongooseimctl`
@@ -14,7 +14,7 @@ Have a look around. We're currently working intensively on improving MongooseIM 
   * [[Advanced configuration]]
     * [[Everything about LDAP]]
     * [[Listener modules]]
-    * [Extension modules](../Modules)
+    * [Extension modules](wiki/Modules)
 
 - [[Security]]
 
@@ -24,7 +24,7 @@ Have a look around. We're currently working intensively on improving MongooseIM 
   - [[Cluster configuration and node management]]
   - [[Logging & monitoring]]
 
-- [Introduction to Hooks and Handlers](../hooks-and-handlers) is worth reading if you are interested
+- [Introduction to Hooks and Handlers](wiki/hooks-and-handlers) is worth reading if you are interested
   in writing your own modules. It contains the following:
   * A description of the hooks and handlers mechanism used in MongooseIM and ejabberd to call
     functions and pass data between various modules
@@ -33,4 +33,4 @@ Have a look around. We're currently working intensively on improving MongooseIM 
   * A list of all the available hooks (and a script to extract it from the source of your version
     of MIM/ejabberd)
 
-- [Folsom Metrics](../REST-interface-to-folsom-metrics) provides an overview of the API and data format used by MongooseIM's REST metrics interface.
+- [Folsom Metrics](wiki/REST-interface-to-folsom-metrics) provides an overview of the API and data format used by MongooseIM's REST metrics interface.
