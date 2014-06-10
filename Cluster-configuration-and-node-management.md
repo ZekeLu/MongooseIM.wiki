@@ -78,11 +78,11 @@ Checklist:
 ### Initial node
 
 There is no action required on the initial node. 
-Just start MongooseIM using `mongoosectl start` or `mongoosectl live`
+Just start MongooseIM using `mongooseim start` or `mongooseim live`
 
-### New  node
+### New node
 
-Start erlang shell  `-sname mongooseim@node2 -setcookie ejabberd`
+Start an Erlang shell with `mongooseim console_clean`, and enter:
 
     mnesia:start().
     OtherNode = 'mongooseim@node1'.
@@ -92,11 +92,11 @@ Start erlang shell  `-sname mongooseim@node2 -setcookie ejabberd`
         Tab <- [acl,config,iq_response,local_config,node,route,s2s,
                       session,sm_session,sql_pool]].
 
-Exit shell and start MongooseIM using `mongoosectl start/live`
+Exit shell and start MongooseIM using `mongooseim start/live`
 
 ### Remove node
 
-To remove a node, connect to a different one and use `mongoosectl debug`
+To remove a node, connect to a different one and use `mongooseim debug`
 
     DeadNode = 'mongooseim@node2'.
     mnesia:del_table_copy(schema, DeadNode).
