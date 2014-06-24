@@ -34,3 +34,5 @@ Have a look around. We're currently working intensively on improving MongooseIM 
     of MIM/ejabberd)
 
 - [Folsom Metrics](wiki/REST-interface-to-folsom-metrics) provides an overview of the API and data format used by MongooseIM's REST metrics interface.
+
+- [Contribution](wiki/Contribution)
