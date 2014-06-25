@@ -5,7 +5,7 @@ If you find any bugs or have any question regarding MongooseIM, feel free to cre
 Pull requests are more than welcome. If you implement a new feature, fix a bug or have an idea to improve MongooseIM, feel free to send a pull request. Our travis CI will test it automatically and some of the team members will review your code.
 
 ## Dedicated tests
-Created a pull request with changes requiring new tests? With MongooseIM and travis integration ([#225](https://github.com/esl/MongooseIM/pull/225)), additional testing is easy as pie . If travis discovers a branch (in ejabberd_tests repo) named the same as the branch from which the pull request was sent, it will use this branch and also comment the pull request so everyone knows which tests are used.
+Created a pull request with changes requiring new tests? With MongooseIM and travis integration ([#225](https://github.com/esl/MongooseIM/pull/225)), additional testing is easy as pie. If travis discovers a branch (in ejabberd_tests repo) named the same as the branch from which the pull request was sent, it will use this branch and also comment the pull request so everyone knows which tests are used.
 
 > Assumptions, the branch from which the pull request was created is called `awsome_feature`
 
