@@ -24,6 +24,8 @@ Handles pure XMPP connections, relies on `ejabberd_listener` for listening. It p
 
 Manages all HTTP-based services. Unlike `ejabberd_c2s`, it doesn't use `ejabberd_receiver` or `ejabberd_listener`.
 
+Currently it is not possible to use different ports e.g. for BOSH and Websockets.
+
 **Default port:** 5280
 
 ### Configuration
@@ -34,7 +36,7 @@ Manages all HTTP-based services. Unlike `ejabberd_c2s`, it doesn't use `ejabberd
 * `cert` (string, optional, no default value) - Path to the SSL certificate in X509 format.
 * `key` (string, optional, no default value) - Path to the SSL private key in X509 format.
 * `key_pass` (string, optional, default: `undefined`) - Password to a private key, `undefined` for no password.
-* `modules` (list of tuples: `{AllowedConnectionOrigin, Path, Modules}`) - List of enabled HTTP-based modules.
+* `modules` (list of tuples: `{Host, Path, Modules}`) - List of enabled HTTP-based modules. `"_"` equals any host.
   * `mod_bosh` - BOSH connections handler. Default declaration: `{"_", "/http-bind", mod_bosh}`
   * `mod_websockets` - Websocket connections, both [old](http://xmpp.org/extensions/xep-0206.html) and [new](http://datatracker.ietf.org/doc/draft-ietf-xmpp-websocket/?include_text=1) type. Default declaration: `{"_", "/ws-xmpp", mod_websockets}`
   * `mod_metrics` - REST API for accessing internal MongooseIM metrics. Please refer to [[REST interface to folsom metrics]] for more information. Default declaration: `{"localhost", "/metrics", mod_metrics}`.
