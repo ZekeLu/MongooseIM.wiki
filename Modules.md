@@ -343,6 +343,6 @@ Provides support for VCards, as specified in [XEP-0054 (vcard-temp)](http://xmpp
 
 ### mod_websockets
 
-If you'd like to use the Websocket connections, it is required to enable it both in [`listen` section of `ejabberd.cfg`](Listener-modules) and as a module.
+If you'd like to use the Websocket connections, it is required to enable it both in [`listen` section of `ejabberd.cfg`](Listener-modules) and as a module. Websockets are enabled by default.
 
 **No options for this module**
