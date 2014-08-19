@@ -346,3 +346,11 @@ Provides support for VCards, as specified in [XEP-0054 (vcard-temp)](http://xmpp
 If you'd like to use the Websocket connections, it is required to enable it both in [`listen` section of `ejabberd.cfg`](Listener-modules) and as a module. Websockets are enabled by default.
 
 **No options for this module**
+
+### mod_carboncopy
+
+Provides support for [XEP-0280 (Message Carbons)](http://xmpp.org/extensions/xep-0280.html). A very useful and widely used module in many famous chat services like facebook, yahoo messenger, skype etc. Helps a carbon enabled client to receive all normal chat messages and stay in sync with messages sent/received from/to other devices to help user switch devices without any confusions.
+
+More information can be found [here](https://github.com/esl/MongooseIM/wiki/mod_carboncopy).
+
+**No options for this module**
