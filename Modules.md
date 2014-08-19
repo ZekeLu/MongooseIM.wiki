@@ -44,6 +44,10 @@ If you want to use BOSH, it is required to enable it both in [`listen` section o
 * **backend** (atom, default: `mnesia`) - Backend used for storing BOSH session data. `mnesia` is the only supported value.
 * **maxpause** (positive integer, default: 120) - Maximum allowed pause in seconds (e.g. to switch between pages and then resume connection) to request by client-side.
 
+### mod_carboncopy
+See the [[mod_carboncopy module documentation]].
+
+
 ### mod_disco
 
 Implements [XEP-0030 (Service Discovery)](http://xmpp.org/extensions/xep-0030.html). The module itself only provides the essential disco interface, the actual capabilities announced by Service Discovery are gathered via executing a fold-type hook.
