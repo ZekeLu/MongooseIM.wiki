@@ -19,24 +19,24 @@ There are 2 types of options: params and features. Unlike params, features can b
 * **hosts** - param
  * **Description:** List of supported XMPP domains. Usually it's best to stick with just one or two domains.
  * **Warning:** extension modules and database backends will be started separately for every domain, so when increasing the number of domains please make sure you have enough resources available (e.g. connection limit set in DBMS).
- * **Example:** `"[\"localhost\", \"domain2\"]"`
+ * **Example:** `["localhost", "domain2"]`
 
 * **host_config** - feature
  * **Description:** List of specific options for chosen XMPP domains. They will override the global ones. Allowed keys are marked on [[Advanced configuration]] page
  
-* **Syntax:** `"{host_config, \"overridden-domain\", [{key, value}]}."`
- * **Example:** `"{host_config, \"localhost2\", [{auth_method, anonymous}, {allow_multiple_connections, false}]}." `
+ * **Syntax:** `{host_config, "overridden-domain", [{key, value}]}.`
+ * **Example:** `{host_config, "localhost2", [{auth_method, anonymous}, {allow_multiple_connections, false}]}.`
 
 * **odbc_server** - feature
  * **Description:** SQL DB connection configuration. Currently supported DB types are `mysql` and `pgsql`. To enable the connection, remove '%%' prefix from value.
- * **Syntax:** `"{odbc_server, {Type, Host, Port, DBName, Username, Password}}."`
+ * **Syntax:** `{odbc_server, {Type, Host, Port, DBName, Username, Password}}.`
 
 * **auth_ldap** - feature
  * **Description:** Put [[LDAP configuration]] here.
 
 * **s2s_addr** - feature
  * **Description:** Override DNS lookup for specific non-local XMPP domain and use predefined server IP and port for S2S connection (server-to-server).
- * **Syntax:** `"{ {s2s_addr, \"some-domain\"}, { {10,20,30,40}, 7890 } }."`
+ * **Syntax:** `{ {s2s_addr, "some-domain"}, { {10,20,30,40}, 7890 } }.`
 
 * **s2s_default_policy** - param
  * **Description:** Default policy for new S2S (server-to-server) **both incoming and outgoing** connection to/from unknown remote server. 
