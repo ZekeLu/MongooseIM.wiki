@@ -4,7 +4,7 @@
 
 - Request
 ```xml
-<iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5ba">
+<iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
     <query xmlns="aft:iq:groupchat" query_type="get_groups"></query>
 </iq>
 ```
@@ -23,7 +23,7 @@
 ### 2. 根据群组 GroupId 获取群组所有成员
 - Request
 ```xml
-<iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5ba">
+<iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
     <query xmlns="aft:iq:groupchat" query_type="get_members" groupid="1"></query>
 </iq>
 ```
