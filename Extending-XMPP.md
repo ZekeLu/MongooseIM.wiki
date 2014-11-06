@@ -5,14 +5,14 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
-    <query xmlns="aft:iq:groupchat" query_type="get_groups"></query>
+    <query xmlns="aft:groupchat" query_type="get_groups"></query>
 </iq>
 ```
 
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
-    <query xmlns="aft:iq:groupchat" query_type="get_groups">
+    <query xmlns="aft:groupchat" query_type="get_groups">
 [{"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost"},
 {"groupid":"3","groupname":"FirstGroup","master":"13412345678@localhost"},
 {"groupid":"4","groupname":"FirstGroup","master":"13412345678@localhost"}]
@@ -24,13 +24,13 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
-    <query xmlns="aft:iq:groupchat" query_type="get_members" groupid="1"></query>
+    <query xmlns="aft:groupchat" query_type="get_members" groupid="1"></query>
 </iq>
 ```
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
-<query xmlns="aft:iq:groupchat" query_type="get_members" groupid="1">
+<query xmlns="aft:groupchat" query_type="get_members" groupid="1">
 [{"userjid":"13411111111@localhost","nickname":"default"}]</query>
 </iq>
 ```
@@ -39,14 +39,14 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
-    <query xmlns="aft:iq:groupchat" query_type="create_group" groupname="FirstGroup"></query>
+    <query xmlns="aft:groupchat" query_type="create_group" groupname="FirstGroup"></query>
 </iq>
 ```
 
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5a">
-<query xmlns="aft:iq:groupchat" query_type="create_group">
+<query xmlns="aft:groupchat" query_type="create_group">
 {"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost"}
 </query>
 </iq>
@@ -56,14 +56,14 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" id="aad5a" type="set">
-   <query xmlns="aft:iq:groupchat" groupid="3" query_type="add_member">
+   <query xmlns="aft:groupchat" groupid="3" query_type="add_member">
    ["13411111111@localhost","13422222222@localhost"]</query>
 </iq>
 ```
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5a">
-<query xmlns="aft:iq:groupchat" query_type="add_member" groupid="1">
+<query xmlns="aft:groupchat" query_type="add_member" groupid="1">
 [{"userjid":"13411111111@localhost","nickname":"张三"},{"userjid":"13422222222@localhost","nickname":"李四"}]
 </query>
 </iq>
@@ -71,7 +71,7 @@
 - Push
 ```xml
 <message from="aftgroup_1@localhost" type="chat" push="true" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:push:group" groupid="1" groupname="FirstGroup" master="13412345678@localhost" type="groupmember">
+     <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" master="13412345678@localhost" type="groupmember">
 [{"userjid":"13422222222@localhost","nickname":"gnick2","action":"add"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"add"}]</push>
 </message>
@@ -81,7 +81,7 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" id="2115763" type="set">
-   <query xmlns="aft:iq:groupchat" query_type="group_member" groupname="FirstGroup">
+   <query xmlns="aft:groupchat" query_type="group_member" groupname="FirstGroup">
    ["13411111111@localhost","13422222222@localhost"]</query>
 </iq>
 ```
@@ -89,7 +89,7 @@
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="2115763">
-<query xmlns="aft:iq:groupchat" master="13412345678@localhost" query_type="group_member" groupid="33" groupname="FirstGroup">
+<query xmlns="aft:groupchat" master="13412345678@localhost" query_type="group_member" groupid="33" groupname="FirstGroup">
 [{"userjid":"13422222222@localhost","nickname":"n2"},{"userjid":"13411111111@localhost","nickname":"n1"}]</query>
 </iq>
 ```
@@ -97,7 +97,7 @@
 - Push
 ```xml
 <message from="aftgroup_33@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:push:group" groupid="33" groupname="FirstGroup" master="13412345678@localhost"  type="groupmember">
+     <push xmlns="aft:groupchat" groupid="33" groupname="FirstGroup" master="13412345678@localhost"  type="groupmember">
 [{"userjid":"13412345678@localhost","nickname":"gnick1","action":"add"},
 {"userjid":"13422222222@localhost","nickname":"gnick2","action":"add"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"add"}]</push>
@@ -109,21 +109,21 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
-    <query xmlns="aft:iq:groupchat" query_type="set_groupname" groupid="3" groupname="group3"></query>
+    <query xmlns="aft:groupchat" query_type="set_groupname" groupid="3" groupname="group3"></query>
  </iq>
 ```
 
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5a">
-<query xmlns="aft:iq:groupchat" query_type="set_groupname" groupid="3" groupname="group3"/>
+<query xmlns="aft:groupchat" query_type="set_groupname" groupid="3" groupname="group3"/>
 </iq>
 ```
 
 - Push
 ```xml
 <message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:push:group" type="groupinfo">
+     <push xmlns="aft:groupchat" type="groupinfo">
 [{"groupid":"1","groupname":"groupname2","action":"rename"}]</body>
 </message>
 ```
@@ -132,19 +132,19 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
-    <query xmlns="aft:iq:groupchat" query_type="dismiss_group" groupid="1"></query>
+    <query xmlns="aft:groupchat" query_type="dismiss_group" groupid="1"></query>
  </iq>
 ```
 - Response
 ```xml
 <iq from="1341234578@localhost" type="result" to="1341234578@localhost/caoyue-PC" id="aad5a">
-<query xmlns="aft:iq:groupchat" query_type="dismiss_group" groupid="1"></query>
+<query xmlns="aft:groupchat" query_type="dismiss_group" groupid="1"></query>
 </iq>
 ```
 - Push
 ```xml
 <message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:push:group" type="groupinfo">
+     <push xmlns="aft:groupchat" type="groupinfo">
 [{"groupid":"1","groupname":"groupname2","action":"dismiss"}]</push>
 </message>
 ```
@@ -153,7 +153,7 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
-    <query xmlns="aft:iq:groupchat" query_type="remove_members" groupid="1">
+    <query xmlns="aft:groupchat" query_type="remove_members" groupid="1">
     ["13411111111@localhost","13422222222@localhost"]</query>
  </iq>
 ```
@@ -161,7 +161,7 @@
 - Response
 ```xml
 <iq from="1341234578@localhost" type="result" to="1341234578@localhost/caoyue-PC" id="aad5a">
-<query xmlns="aft:iq:groupchat" query_type="remove_members" groupid="1">
+<query xmlns="aft:groupchat" query_type="remove_members" groupid="1">
 ["13411111111@localhost","13422222222@localhost"]</query>
 </iq>
 ```
@@ -169,7 +169,7 @@
 - Push
 ```xml
 <message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:push:group" groupid="1" groupname="FirstGroup" type="groupmember">
+     <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" type="groupmember">
 [{"userjid":"13422222222@localhost","nickname":"gnick2","action":"remove"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"remove"}]</push>
 </message>
@@ -179,21 +179,21 @@
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
-    <query xmlns="aft:iq:groupchat" query_type="set_nickname" groupid="3" nickname="testnick"></query>
+    <query xmlns="aft:groupchat" query_type="set_nickname" groupid="3" nickname="testnick"></query>
  </iq>
 ```
 
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5a">
-<query xmlns="aft:iq:groupchat" query_type="set_nickname" groupid="3" nickname="testnick"/>
+<query xmlns="aft:groupchat" query_type="set_nickname" groupid="3" nickname="testnick"/>
 </iq>
 ```
 
 - Push
 ```xml
 <message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:push:group" groupid="1" groupname="FirstGroup" type="groupmember">
+     <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" type="groupmember">
 [{"userjid":"13422222222@localhost","nickname":"gnick2","action":"rename"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"rename"}]</push>
 </message>
