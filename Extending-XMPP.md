@@ -207,3 +207,28 @@
      <body>hello!</body>
 </message>
 ```
+
+# Messages
+```xml
+<message type="chat" to="2675f682-760f-4150-a012-4a8ac4ba0dd2@54.255.140.120" from=“2675f682-760f-4150-a012-4a8ac4ba0dd2@54.255.140.120”>
+ <body>
+  <messageTime>世界标准UTC时间格式</messageTime>     <!—这个消息回复时有,发送没有—>
+  <messageType>0~9这样的数字</messageType> 
+  <messageID>字符串</messageID>
+  <isPrivate>0/1</isPrivate>
+  <isChatRoomMessage>0/1</isChatRoomMessage>
+  <additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+   <messageText>文本消息内容</messageText>
+   <filePath>文件下载路径</filePath>
+   <fileName>文件名称</fileName>
+   <fileData>文件内容的base66编码</fileData>
+   <latitude>70.123456</latitude>
+   <longitude>70.123456</longitude>
+   <chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+   <timeLength>1.000000001</timeLength>
+   <aspectRatio>4.76092</aspectRatio>
+   <messageTag>1/0</messageTag>
+  </addMessageInfo>
+ </body>
+</message>
+```
