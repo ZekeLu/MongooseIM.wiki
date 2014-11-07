@@ -35,7 +35,7 @@
 		<messageID>字符串</messageID>
 		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<messageText>文本消息内容</messageText>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
@@ -50,7 +50,7 @@
 		<messageID>字符串</messageID>
 		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<messageText>文本消息内容</messageText>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
@@ -99,7 +99,7 @@
 		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
@@ -115,7 +115,7 @@
 		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
@@ -167,7 +167,7 @@
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage >
 	</body>
 	<isGroupChat>1</isGroupChat>
@@ -184,7 +184,7 @@
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
@@ -236,7 +236,7 @@
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
@@ -253,7 +253,7 @@
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
@@ -302,7 +302,7 @@
 		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
@@ -318,7 +318,7 @@
 		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
-			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
