@@ -262,3 +262,68 @@
 	<messageType>3</messageType>	
 </message>
 ```
+##5.位置消息：
+####5.1用户发送普通的地理位置信息：
+```xml
+<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
+	<body>
+		<messageID>字符串</messageID>
+		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+			<latitude>70.123456</latitude>
+			<longitude>70.123456</longitude>
+		</addMessageInfo>
+	</body>
+	<isGroupChat>0</isGroupChat>
+	<isPrivate>0/1</isPrivate>
+	<messageType>4</messageType>	
+</message>
+```
+####5.2用户接受普通的地理位置信息：
+```xml
+<message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
+	<body>
+		<messageID>字符串</messageID>
+		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+			<latitude>70.123456</latitude>
+			<longitude>70.123456</longitude>
+		</addMessageInfo>
+	</body>
+	<timestamp>世界标准UTC时间格式</timestamp> 
+	<isGroupChat>0</isGroupChat>
+	<isPrivate>0/1</isPrivate>
+	<messageType>4</messageType>	
+</message>
+```
+####5.3用户发送群组地理位置信息：
+```xml
+<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
+	<body>
+		<messageID>字符串</messageID>
+		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+			<latitude>70.123456</latitude>
+			<longitude>70.123456</longitude>
+			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+		</addMessageInfo>
+	</body>
+	<isGroupChat>1</isGroupChat>
+	<isPrivate>0/1</isPrivate>
+	<messageType>4</messageType>	
+</message>
+```
+####5.4用户接收群组地理位置信息：
+```xml
+<message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
+	<body>
+		<messageID>字符串</messageID>
+		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+			<latitude>70.123456</latitude>
+			<longitude>70.123456</longitude>
+			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
+		</addMessageInfo>
+	</body>
+	<timestamp>世界标准UTC时间格式</timestamp> 
+	<isGroupChat>1</isGroupChat>
+	<isPrivate>0/1</isPrivate>
+	<messageType>4</messageType>	
+</message>
+```
