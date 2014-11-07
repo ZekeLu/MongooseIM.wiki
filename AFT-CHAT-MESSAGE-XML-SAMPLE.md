@@ -4,9 +4,9 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<messageText>文本消息内容</messageText>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>0</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -18,9 +18,9 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<messageText>文本消息内容</messageText>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>0</isGroupChat>
@@ -33,10 +33,10 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<messageText>文本消息内容</messageText>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -48,10 +48,10 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<messageText>文本消息内容</messageText>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>1</isGroupChat>
@@ -65,10 +65,10 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		< additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
-		</addMessageInfo>
+		</additionMessage >
 	</body>
 	<isGroupChat>0</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -80,10 +80,10 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>0</isGroupChat>
@@ -96,11 +96,11 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -112,11 +112,11 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>1</isGroupChat>
@@ -130,11 +130,11 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>0</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -146,11 +146,11 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>0</isGroupChat>
@@ -163,12 +163,12 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage >
 	</body>
 	<isGroupChat>1</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -180,12 +180,12 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>1</isGroupChat>
@@ -199,11 +199,11 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>0</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -215,11 +215,11 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>0</isGroupChat>
@@ -232,12 +232,12 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -249,12 +249,12 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>1</isGroupChat>
@@ -268,10 +268,10 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>0</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -283,10 +283,10 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>0</isGroupChat>
@@ -299,11 +299,11 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<isGroupChat>1</isGroupChat>
 	<isPrivate>0/1</isPrivate>
@@ -315,11 +315,11 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessageInfo xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
 			<chatRoomUserJid>123456789@localhost.com</chatRoomUserJid>
-		</addMessageInfo>
+		</additionMessage>
 	</body>
 	<timestamp>世界标准UTC时间格式</timestamp> 
 	<isGroupChat>1</isGroupChat>
