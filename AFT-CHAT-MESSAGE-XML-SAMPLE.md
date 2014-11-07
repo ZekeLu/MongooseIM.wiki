@@ -210,7 +210,7 @@
 	<messageType>3</messageType>	
 </message>
 ```
-####4.2用户接受普通图片信息：
+####4.2用户接收普通图片信息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -278,7 +278,7 @@
 	<messageType>4</messageType>	
 </message>
 ```
-####5.2用户接受普通的地理位置信息：
+####5.2用户接收普通的地理位置信息：
 ```xml
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
