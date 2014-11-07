@@ -4,7 +4,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:messageaft:message”>
 			<messageText>文本消息内容</messageText>
 		</additionMessage>
 	</body>
@@ -18,7 +18,7 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<messageText>文本消息内容</messageText>
 		</additionMessage>
 	</body>
@@ -33,7 +33,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<messageText>文本消息内容</messageText>
 			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
@@ -48,7 +48,7 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<messageText>文本消息内容</messageText>
 			<groupUserJid>123456789@localhost.com</groupUserJid>
 		</additionMessage>
@@ -65,7 +65,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		< additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		< additionMessage xmls=“aft:message”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
 		</additionMessage >
@@ -80,7 +80,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
 		</additionMessage>
@@ -96,7 +96,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
 			<groupUserJid>123456789@localhost.com</groupUserJid>
@@ -112,7 +112,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileData>文件内容的base64编码</fileData>
 			<timeLength>1.000000001</timeLength>
 			<groupUserJid>123456789@localhost.com</groupUserJid>
@@ -130,7 +130,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
@@ -146,7 +146,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
@@ -163,7 +163,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
@@ -180,7 +180,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<timeLength>1.000000001</timeLength>
@@ -199,7 +199,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
@@ -215,7 +215,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
@@ -232,7 +232,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
@@ -249,7 +249,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<fileName>文件名称</fileName>
 			<filePath>文件下载路径</filePath>
 			<aspectRatio>4.76092</aspectRatio>
@@ -268,7 +268,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
 		</additionMessage>
@@ -283,7 +283,7 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
 		</additionMessage>
@@ -299,7 +299,7 @@
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
 			<groupUserJid>123456789@localhost.com</groupUserJid>
@@ -315,7 +315,7 @@
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
 		<messageID>字符串</messageID>
-		<additionMessage xmls=“http://kissnapp.com/message/AdditionMessage”>
+		<additionMessage xmls=“aft:message”>
 			<latitude>70.123456</latitude>
 			<longitude>70.123456</longitude>
 			<groupUserJid>123456789@localhost.com</groupUserJid>
