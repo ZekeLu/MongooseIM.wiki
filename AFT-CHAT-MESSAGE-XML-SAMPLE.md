@@ -1,5 +1,5 @@
-##文字消息：
-####普通的用户发送：
+##1.文字消息：
+####1.1用户发送普通文字消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -13,7 +13,7 @@
 	<messageType>0</messageType>	
 </message>
 ```
-####普通接收：
+####1.2用户接收普通文字消息：
 ```xml
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -28,7 +28,7 @@
 	<messageType>0</messageType>	
 </message>
 ```
-####群组发消息：
+####1.3用户发送群组聊天文字消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -43,7 +43,7 @@
 	<messageType>0</messageType>	
 </message>
 ```
-####群组接收消息：
+####1.4用户接收群组文字消息：
 ```xml
 <message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -59,8 +59,8 @@
 	<messageType>0</messageType>	
 </message>
 ```
-##语音消息：
-####普通发：
+##2.语音消息：
+####2.1用户发送普通语音消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -75,7 +75,7 @@
 	<messageType>1</messageType>	
 </message>
 ```
-####普通接：
+####2.2用户接收普通语音消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -91,7 +91,7 @@
 	<messageType>1</messageType>	
 </message>
 ```
-####群组发：
+####2.4用户发送群组语音消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -107,7 +107,7 @@
 	<messageType>1</messageType>	
 </message>
 ```
-####群组收：
+####2.4用户接收群组语音消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -124,8 +124,8 @@
 	<messageType>1</messageType>	
 </message>
 ```
-##视频消息：
-####普通发：
+##3.视频消息：
+####3.1用户发送普通的视频文件消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -141,7 +141,7 @@
 	<messageType>2</messageType>	
 </message>
 ```
-####普通接：
+####3.2用户接收普通的视频文件消息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -158,7 +158,7 @@
 	<messageType>2</messageType>	
 </message>
 ```
-####群组发：
+####3.3用户发送群组视频文件信息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -175,7 +175,7 @@
 	<messageType>2</messageType>	
 </message>
 ```
-####群组收：
+####3.4用户接收群组视频文件信息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -193,8 +193,8 @@
 	<messageType>2</messageType>	
 </message>
 ```
-##图片消息：
-####普通发：
+##4.图片消息：
+####4.1用户发送普通图片信息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -210,7 +210,7 @@
 	<messageType>3</messageType>	
 </message>
 ```
-####普通接：
+####4.2用户接受普通图片信息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -227,7 +227,7 @@
 	<messageType>3</messageType>	
 </message>
 ```
-####群组发：
+####4.3用户发送群组图片信息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
@@ -244,7 +244,7 @@
 	<messageType>3</messageType>	
 </message>
 ```
-####群组收：
+####4.4用户接收群组图片信息：
 ```xml
 <message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
 	<body>
