@@ -1,6 +1,6 @@
-## Aft Groupchat API
+## Groupchat
 
-### 1. 获取自己的所有群组
+### 1. Get all groups
 
 - Request
 ```xml
@@ -20,7 +20,7 @@
 </iq>
 ```
 
-### 2. 根据群组 GroupId 获取群组所有成员
+### 2. Get members of a group by groupdId
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
@@ -35,7 +35,7 @@
 </iq>
 ```
 
-### 3. 创建一个群组
+### 3. Create a group
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
@@ -52,7 +52,7 @@
 </iq>
 ```
 
-### 4. 向群组中添加成员
+### 4. Add memebers to a group
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" id="aad5a" type="set">
@@ -77,7 +77,7 @@
 </message>
 ```
 
-### 5. 创建群组同时添加成员
+### 5. Create a group and add memebers to it
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" id="2115763" type="set">
@@ -105,7 +105,7 @@
 ```
 
 
-### 6. 修改群组名称
+### 6. Modify group name
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
@@ -128,7 +128,7 @@
 </message>
 ```
 
-### 7. 解散群（群主）
+### 7. Dismiss a group (by its owner)
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
@@ -149,7 +149,7 @@
 </message>
 ```
 
-### 8. 删除成员（包括删除其他成员和自己退出群）
+### 8. Remove members from a group (a user quit a group or an owner remove members)
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
@@ -175,7 +175,7 @@
 </message>
 ```
 
-### 9. 群组成员修改群内昵称
+### 9. A memeber modify his group nickname
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
@@ -200,7 +200,7 @@
 ```
 
 
-### 10. 发送群组消息
+### 10. Send message to a group
 
 Refer to [the **Messages** section](#messages)
 
