@@ -70,7 +70,7 @@
 ```
 - Push
 ```xml
-<message from="aftgroup_1@localhost" type="chat" push="true" xml:lang="en" to="13412345678@localhost">
+<message from="1@localhost" type="chat" push="true" xml:lang="en" to="13412345678@localhost">
      <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" master="13412345678@localhost" type="groupmember">
 [{"userjid":"13422222222@localhost","nickname":"gnick2","action":"add"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"add"}]</push>
@@ -96,7 +96,7 @@
 
 - Push
 ```xml
-<message from="aftgroup_33@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
+<message from="33@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
      <push xmlns="aft:groupchat" groupid="33" groupname="FirstGroup" master="13412345678@localhost"  type="groupmember">
 [{"userjid":"13412345678@localhost","nickname":"gnick1","action":"add"},
 {"userjid":"13422222222@localhost","nickname":"gnick2","action":"add"},
@@ -122,7 +122,7 @@
 
 - Push
 ```xml
-<message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
+<message from="1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
      <push xmlns="aft:groupchat" type="groupinfo">
 [{"groupid":"1","groupname":"groupname2","action":"rename"}]</body>
 </message>
@@ -143,7 +143,7 @@
 ```
 - Push
 ```xml
-<message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
+<message from="1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
      <push xmlns="aft:groupchat" type="groupinfo">
 [{"groupid":"1","groupname":"groupname2","action":"dismiss"}]</push>
 </message>
@@ -168,7 +168,7 @@
 
 - Push
 ```xml
-<message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
+<message from="1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
      <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" type="groupmember">
 [{"userjid":"13422222222@localhost","nickname":"gnick2","action":"remove"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"remove"}]</push>
@@ -192,7 +192,7 @@
 
 - Push
 ```xml
-<message from="aftgroup_1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
+<message from="1@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
      <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" type="groupmember">
 [{"userjid":"13422222222@localhost","nickname":"gnick2","action":"rename"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"rename"}]</push>
