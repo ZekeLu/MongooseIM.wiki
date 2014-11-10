@@ -204,12 +204,12 @@
 
 Refer to [the **Messages** section](#messages)
 
-# Messages
+## Messages
 
 - Send
 ```xml
 <message type="chat" to="receive-jid@server">
-    <info xmlns="aft:message" type="0" id="message-id" groupChat="1" private="1">
+    <info xmlns="aft:message" type="0" id="message-id" groupChat="1">
         <text></text>
         <audio></audio>
         <video></video>
@@ -222,7 +222,7 @@ Refer to [the **Messages** section](#messages)
 - Receive
 ```xml
 <message type="chat" from="sender-jid@server" to="receiver-jid@server">
-    <info xmlns="aft:message" type="0" id="message-id" groupChat="1" private="1" timestamp="utc">
+    <info xmlns="aft:message" type="0" id="message-id" groupChat="1" timestamp="utc">
         <text></text>
         <audio></audio>
         <video></video>
@@ -233,9 +233,9 @@ Refer to [the **Messages** section](#messages)
 </message>
 ```
 
-## Notes
+### Notes
 
-### type
+#### type
 
 Specify the message type. The `<info/>` tag will contains only one coresponding element of that type.
 
@@ -245,13 +245,15 @@ Specify the message type. The `<info/>` tag will contains only one coresponding 
  * 3: picture
  * 4: location
 
-### groupChat
+**Note:** extend subelements by attributes if possible to reduce the payload.
+
+#### groupChat
 
  * 0: it's not a group chat message (default)
  * 1: it's a group chat message
 
 When it's a group chat message, the `to` attribute of the sent out message is the group jid. The server MUST add a `<sender/>` element to the `<info/>` element. The client should not provide the `<sender/>` element; if it does, the server should overwrite this element.
 
-### timestamp
+#### timestamp
 
 The time when the server receives this message. It MUST be expressed in UTC. The timestamp is added on the server and the client should not provide it.
