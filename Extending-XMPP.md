@@ -201,19 +201,15 @@
 
 
 ### 10. 发送群组消息
-- Push
-```xml
-<message from="13412345678@localhost" type="chat" xml:lang="en" to="aftgroup_1@localhost">
-     <body>hello!</body>
-</message>
-```
+
+Refer to [the **Messages** section](#messages)
 
 # Messages
 
 - Send
 ```xml
-<message type="chat" to="groupid@54.255.140.120">
-    <info xmlns="aft:message" type="0" id="" groupChat="1" private="1">
+<message type="chat" to="receive-jid@server">
+    <info xmlns="aft:message" type="0" id="message-id" groupChat="1" private="1">
         <text></text>
         <audio></audio>
         <video></video>
@@ -225,14 +221,37 @@
 
 - Receive
 ```xml
-<message type="chat" from="groupid@54.255.140.120" to="">
-    <info xmlns="aft:message" type="0" id="" groupChat="1" private="1" timestamp="utc">
+<message type="chat" from="sender-jid@server" to="receiver-jid@server">
+    <info xmlns="aft:message" type="0" id="message-id" groupChat="1" private="1" timestamp="utc">
         <text></text>
         <audio></audio>
         <video></video>
-        <location l="" _=""></location>
+        <location></location>
         <picture></picture>
         <sender></sender>
     </info>
 </message>
 ```
+
+## Notes
+
+### type
+
+Specify the message type. The `<info/>` tag will contains only one coresponding element of that type.
+
+ * 0: text message (default)
+ * 1: audio message
+ * 2: video message
+ * 3: picture
+ * 4: location
+
+### groupChat
+
+ * 0: it's not a group chat message (default)
+ * 1: it's a group chat message
+
+When it's a group chat message, the `to` attribute of the sent out message is the group jid. The server MUST add a `<sender/>` element to the `<info/>` element. The client should not provide the `<sender/>` element; if it does, the server should overwrite this element.
+
+### timestamp
+
+The time when the server receives this message. It MUST be expressed in UTC. The timestamp is added on the server and the client should not provide it.
