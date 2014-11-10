@@ -149,7 +149,10 @@
 </message>
 ```
 
-### 8. Remove members from a group (a user quit a group or an owner remove members)
+### 8. Remove members from a group
+
+It happens when a user quit a group or an owner remove members.
+
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
