@@ -263,20 +263,45 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 
 
 ## Phone Search
-* receive:
+* Request:
 ```xml
 <iq from="base@54.255.140.120/res" id="5244001" type="set">
-    <search xmlns="jabber:iq:aft_search" search_type="contact_phone_list">
-        13837125213,13598032758,15041129527, ...
+    <search xmlns="aft:search-phone" search_type="contact_phone_list">
+        13837125213,13598032758,15041129527,...
     </search>
 </iq>
 ```
 
-* Response( if result is empty, json is {"people":[]}
+* Response( if result is empty, json is {"people":[]} )
 ```xml
 <iq xmlns="jabber:client" from="baseJID@54.255.140.120" to="baseJID@54.255.140.120/Res" type="result" id="5244001">
     <search xmlns="aft:search-phone" search_type="contact_phone_list">
         {"people":[{"13837125213":"uuid@54.255.140.120"},{"15041129527":"uuid@54.255.140.120"}]}
     </search>
 </iq>
+```
+
+
+
+## Get jid, nickname, photo by phone or email
+* Request( XEP-0055 )
 ```xml
+<iq to="vjud.54.255.140.120" id="2224356" type="set">
+    <query xmlns="jabber:iq:search">
+        <x xmlns="jabber:x:data" search_ID_type="phone" type="aft_submit">
+            15225181538
+        </x>
+    </query>
+</iq>
+```
+
+* Response( if nickname and photo is empty, will ignore it in json ).
+```xml
+<iq from='vjud.192.168.11.132' to='jid@192.168.11.132/WIN-MATUT28IVN1' id='2224356' type='result'>
+    <query xmlns='jabber:iq:search'>
+        <x xmlns='jabber:x:data' search_ID_type='phone' type='result'>
+          {15225181538:[{jid:123}, {nickname:xxx},{photo:xxxxxxxxxx}]
+      </x>
+    </query>
+</iq>
+```
