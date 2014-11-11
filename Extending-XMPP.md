@@ -265,7 +265,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 ## Phone Search
 * Request:
 ```xml
-<iq from="base@54.255.140.120/res" id="5244001" type="set">
+<iq from="base@54.255.140.120/res" id="5244001" type="get">
     <search xmlns="aft:search-phone" search_type="contact_phone_list">
         13837125213,13598032758,15041129527,...
     </search>
