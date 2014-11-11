@@ -295,12 +295,12 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 </iq>
 ```
 
-* Response( if nickname and photo is empty, will ignore it in json ).
+* Response( if nickname and photo is empty, will ignore it in json, is result is emtpy no jason).
 ```xml
 <iq from='vjud.192.168.11.132' to='jid@192.168.11.132/WIN-MATUT28IVN1' id='2224356' type='result'>
     <query xmlns='jabber:iq:search'>
         <x xmlns='jabber:x:data' search_ID_type='phone' type='result'>
-          {15225181538:[{jid:123}, {nickname:xxx},{photo:xxxxxxxxxx}]
+          {15225181538:[{jid:xxx}, {nickname:xxx},{photo:xxxxxxxxxx}]
       </x>
     </query>
 </iq>
