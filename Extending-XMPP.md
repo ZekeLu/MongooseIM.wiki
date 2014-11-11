@@ -262,20 +262,21 @@ When it's a group chat message, the `to` attribute of the sent out message is th
 The time when the server receives this message. It MUST be expressed in UTC. The timestamp is added on the server and the client should not provide it.
 
 
-
-## receive:
+## Phone Search
+* receive:
+```xml
 <iq from="base@54.255.140.120/res" id="5244001" type="set">
     <search xmlns="jabber:iq:aft_search" search_type="contact_phone_list">
         13837125213,13598032758,15041129527, ...
     </search>
 </iq>
-````
+```
 
 * Response( if result is empty, json is {"people":[]}
-````xml
+```xml
 <iq xmlns="jabber:client" from="baseJID@54.255.140.120" to="baseJID@54.255.140.120/Res" type="result" id="5244001">
     <search xmlns="aft:search-phone" search_type="contact_phone_list">
         {"people":[{"13837125213":"uuid@54.255.140.120"},{"15041129527":"uuid@54.255.140.120"}]}
     </search>
 </iq>
-````xml
+```xml
