@@ -263,7 +263,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 
 
 
-%% receive:
+## receive:
 <iq from="base@54.255.140.120/res" id="5244001" type="set">
     <search xmlns="jabber:iq:aft_search" search_type="contact_phone_list">
         13837125213,13598032758,15041129527, ...
