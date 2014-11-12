@@ -300,7 +300,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 <iq from='vjud.192.168.11.132' to='jid@192.168.11.132/WIN-MATUT28IVN1' id='2224356' type='result'>
     <query xmlns='jabber:iq:search'>
         <x xmlns='jabber:x:data' search_ID_type='phone' type='result'>
-          {15225181538:[{jid:xxx}, {nickname:xxx},{photo:xxxxxxxxxx}]
+          {"15225181538":[{"jid":"xxx","nickname":"xxx","photo":"xxx"}]}
       </x>
     </query>
 </iq>
