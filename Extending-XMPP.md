@@ -318,3 +318,58 @@ The time when the server receives this message. It MUST be expressed in UTC. The
     </query>
 </iq>
 ```
+
+
+## Private Mode
+- get private mode status
+    + get user roster
+
+        ```xml
+        <iq from="9fc8be5b5da6405c95207c781fe82e8c@localhost" type="result" to="9fc8be5b5da6405c95207c781fe82e8c@localhost/caoyue-PC" id="aafca">
+        <query xmlns="jabber:iq:roster">
+        <item subscription="both" name="13412345678" jid="120118c38f7049f9a47b823c8a8521b8@localhost" private="1" />
+        </query>
+        </iq>
+        ```
+    + get_groups
+
+        ```xml
+        <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
+            <query xmlns="aft:groupchat" query_type="get_groups">
+        [{"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost","private","0"},
+        {"groupid":"3","groupname":"FirstGroup","master":"13412345678@localhost","private","1"},
+        {"groupid":"4","groupname":"FirstGroup","master":"13412345678@localhost","private","0"}]
+        </query>
+        </iq>
+        ```
+- set private mode status
+    + set user in roster
+        - Request
+            ```xml
+            <iq type="get" id="aad5ba">
+                <query xmlns="aft:privatemode" query_type="set_roster_private" userjid="user@server" value="0"></query>
+            </iq>
+            ```
+
+        - Response
+            ```xml
+            <iq type="result" id="aad5ba">
+                <query xmlns="aft:privatemode" query_type="set_roster_private" userjid="user@server" value="0"></query>
+            </iq>
+            ```
+
+    + set group private
+        - Request
+        
+            ```xml
+            <iq type="get" id="aad5ba">
+                <query xmlns="aft:privatemode" query_type="set_group_private" groupid="1" value="0"></query>
+            </iq>
+            ```
+        - Response
+
+            ```xml
+            <iq type="result" id="aad5ba">
+                <query xmlns="aft:privatemode" query_type="set_group_private" groupid="1" value="0"></query>
+            </iq>
+            ```
