@@ -347,14 +347,14 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         - Request
             ```xml
             <iq type="set" id="aad5ba">
-                <query xmlns="aft:privatemode" query_type="contact" subject="user@server" value="0"></query>
+                <query xmlns="aft:privatemode" query_type="contact" subject="user@server" private="0"></query>
             </iq>
             ```
 
         - Response
             ```xml
             <iq type="result" id="aad5ba">
-                <query xmlns="aft:privatemode" query_type="contact" subject="user@server" value="0"></query>
+                <query xmlns="aft:privatemode" query_type="contact" subject="user@server" private="0"></query>
             </iq>
             ```
 
@@ -363,13 +363,13 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         
             ```xml
             <iq type="set" id="aad5ba">
-                <query xmlns="aft:privatemode" query_type="group" subject="1" value="0"></query>
+                <query xmlns="aft:privatemode" query_type="group" subject="1" private="0"></query>
             </iq>
             ```
         - Response
 
             ```xml
             <iq type="result" id="aad5ba">
-                <query xmlns="aft:privatemode" query_type="group" subject="1" value="0"></query>
+                <query xmlns="aft:privatemode" query_type="group" subject="1" private="0"></query>
             </iq>
             ```
