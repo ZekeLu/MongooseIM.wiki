@@ -346,7 +346,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
     + set user in roster
         - Request
             ```xml
-            <iq type="get" id="aad5ba">
+            <iq type="set" id="aad5ba">
                 <query xmlns="aft:privatemode" query_type="set_roster_private" userjid="user@server" value="0"></query>
             </iq>
             ```
@@ -362,7 +362,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         - Request
         
             ```xml
-            <iq type="get" id="aad5ba">
+            <iq type="set" id="aad5ba">
                 <query xmlns="aft:privatemode" query_type="set_group_private" groupid="1" value="0"></query>
             </iq>
             ```
