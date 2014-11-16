@@ -373,3 +373,78 @@ The time when the server receives this message. It MUST be expressed in UTC. The
                 <query xmlns="aft:privatemode" query_type="group" subject="1" private="0"></query>
             </iq>
             ```
+
+## Registration
+
+It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/extensions/xep-0077.html#usecases-cancel).
+
+### Register
+
+* Request
+
+```xml
+<iq type='set' id='reg1'>
+  <query xmlns='aft:register'>
+    <phone>13456789</phone>
+    <email>alice@wonderland.com</email>
+    <password>R0m30</password>
+    <nick>Alice</nick>
+  </query>
+</iq>
+```
+
+**Note**: At least one of the `phone` and `email` field is required.
+
+* Response
+
+```xml
+<iq type='set' id='reg1'>
+  <query xmlns='aft:register'>
+    <phone>13456789</phone>
+    <email>alice@wonderland.com</email>
+    <password>R0m30</password>
+    <nick>Alice</nick>
+  </query>
+</iq>
+```
+
+### Unregister
+
+* Request
+
+```xml
+<iq type='set' id='unreg1'>
+  <query xmlns='aft:register'>
+    <remove />
+  </query>
+</iq>
+```
+
+**Note**: The user is inferred from the session
+
+* Response
+
+```xml
+<iq type='result' id='unreg1'/>
+```
+
+### Change password
+
+* Request
+
+```xml
+<iq type='set' id='change1'>
+  <query xmlns='aft:register'>
+    <old_password>R0m30</old_password>
+    <password>R0m30</password>
+  </query>
+</iq>
+```
+
+**Note**: The user is inferred from the session
+
+* Response
+
+```xml
+<iq type='result' id='change1'/>
+```
