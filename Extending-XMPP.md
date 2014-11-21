@@ -413,10 +413,8 @@ It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/
 * Request
 
 ```xml
-<iq type='set' id='unreg1'>
-  <query xmlns='aft:register'>
-    <remove />
-  </query>
+<iq id='59bc3e2485f8151a795e87d377aee080' type='set'>
+    <query xmlns='aft:register'><remove/></query>
 </iq>
 ```
 
@@ -425,7 +423,9 @@ It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/
 * Response
 
 ```xml
-<iq type='result' id='unreg1'/>
+<iq from='2e715a09100e46139ccc0100000379d6@localhost/escalus-default-resource' to='2e715a09100e46139ccc0100000379d6@localhost/escalus-default-resource' id='59bc3e2485f8151a795e87d377aee080' type='result'>
+    <query xmlns='aft:register'><remove/></query>
+</iq>
 ```
 
 ### Change password
