@@ -344,6 +344,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         ```
 - set private mode status
     + set contact in roster
+
         - Request
             ```xml
             <iq type="set" id="aad5ba">
@@ -357,8 +358,16 @@ The time when the server receives this message. It MUST be expressed in UTC. The
                 <query xmlns="aft:privatemode" query_type="contact" subject="user@server" private="0"></query>
             </iq>
             ```
+        - Push
+
+           ```xml
+            <message type="chat" xml:lang="en" to="9fc8be5b5da6405c95207c781fe82e8c@localhost">
+                <push xmlns="aft:privatemode" type="privatemode" mode="contact" subject="120118c38f7049f9a47b823c8a8521b8@localhost" private="1"/>
+            </message>
+           ```
 
     + set group private
+
         - Request
         
             ```xml
@@ -372,6 +381,13 @@ The time when the server receives this message. It MUST be expressed in UTC. The
             <iq type="result" id="aad5ba">
                 <query xmlns="aft:privatemode" query_type="group" subject="1" private="0"></query>
             </iq>
+            ```
+        - Push
+
+           ```xml
+            <message type="chat" xml:lang="en" to="9fc8be5b5da6405c95207c781fe82e8c@localhost">
+                <push xmlns="aft:privatemode" type="privatemode" mode="group" subject="1" private="1"/>
+            </message>
             ```
 
 ## Registration
