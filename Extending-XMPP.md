@@ -414,14 +414,7 @@ It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/
 * Response
 
 ```xml
-<iq type='set' id='reg1'>
-  <query xmlns='aft:register'>
-    <phone>13456789</phone>
-    <email>alice@wonderland.com</email>
-    <password>R0m30</password>
-    <nick>Alice</nick>
-  </query>
-</iq>
+<iq type='result' id='reg1'/>
 ```
 
 ### Unregister
