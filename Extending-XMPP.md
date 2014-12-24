@@ -389,8 +389,9 @@ The time when the server receives this message. It MUST be expressed in UTC. The
                 <push xmlns="aft:privatemode" type="privatemode" mode="group" subject="1" private="1"/>
             </message>
             ```
-    + set privatemode password
-        - Request
+
+- set privatemode password
+    * Request
 
         ```xml
         <iq type="set" id="asdf">
@@ -401,14 +402,14 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         </iq>
         ```
 
-        - Response
+    * Response
 
         ```xml
         <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/XXX' id='asdf' type='result'>
-        <query xmlns='aft:privatemode' query_type='set_password'>
-            <oldpassword>old</oldpassword>
-            <password>new</password>
-          </query>
+            <query xmlns='aft:privatemode' query_type='set_password'>
+                <oldpassword>old</oldpassword>
+                <password>new</password>
+            </query>
         </iq>
 
         <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'   to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/Gajim' id='asdf' type='error'>
@@ -419,10 +420,8 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         <error>password incorrect</error>
         </iq>
         ```
-
-    + privatemode login
-    
-        - Request
+- privatemode login
+    * Request
 
         ```xml
         <iq type="get" id="asdfasdasd">
@@ -431,8 +430,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
           </query>
         </iq>
         ```
-
-        - Response
+    * Response
 
         ```xml
         <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/XXX' id='asdfasdasd' type='result'>
