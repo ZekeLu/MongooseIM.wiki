@@ -421,6 +421,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         ```
 
     + privatemode login
+    
         - Request
 
         ```xml
@@ -447,7 +448,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
         <error>password incorrect</error>
         </iq>
         ```
-        
+
 ## Registration
 
 It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/extensions/xep-0077.html#usecases-cancel).
