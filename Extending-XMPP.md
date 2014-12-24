@@ -389,7 +389,65 @@ The time when the server receives this message. It MUST be expressed in UTC. The
                 <push xmlns="aft:privatemode" type="privatemode" mode="group" subject="1" private="1"/>
             </message>
             ```
+    + set privatemode password
+        - Request
 
+        ```xml
+        <iq type="set" id="asdf">
+          <query xmlns="aft:privatemode" query_type="set_password">
+            <oldpassword>old</oldpassword>
+            <password>new</password>
+          </query>
+        </iq>
+        ```
+
+        - Response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/XXX' id='asdf' type='result'>
+        <query xmlns='aft:privatemode' query_type='set_password'>
+            <oldpassword>old</oldpassword>
+            <password>new</password>
+          </query>
+        </iq>
+
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'   to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/Gajim' id='asdf' type='error'>
+        <query xmlns='aft:privatemode' query_type='set_password'>
+            <oldpassword>old</oldpassword>
+            <password>new</password>
+          </query>
+        <error>password incorrect</error>
+        </iq>
+        ```
+
+    + privatemode login
+        - Request
+
+        ```xml
+        <iq type="get" id="asdfasdasd">
+          <query xmlns="aft:privatemode" query_type="login">
+            <password>password</password>
+          </query>
+        </iq>
+        ```
+
+        - Response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/XXX' id='asdfasdasd' type='result'>
+        <query xmlns='aft:privatemode' query_type='login'>
+            <password>password</password>
+          </query>
+        </iq>
+
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/Gajim' id='asdfasdasd' type='error'>
+        <query xmlns='aft:privatemode' query_type='login'>
+            <password>password</password>
+          </query>
+        <error>password incorrect</error>
+        </iq>
+        ```
+        
 ## Registration
 
 It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/extensions/xep-0077.html#usecases-cancel).
