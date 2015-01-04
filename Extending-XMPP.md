@@ -514,3 +514,46 @@ It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/
 ```xml
 <iq type='result' id='change1'/>
 ```
+
+### Push Token
+- add push token
+    + Request
+
+        ```xml
+        <iq type="set" id="asdfasdasd">
+          <query xmlns="aft:push_service" query_type="add">
+            <token type="1">a48ad8f8asd8a8df</token>
+          </query>
+        </iq>
+        ```
+
+    + Response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/XXX' id='asdfasdasd' type='result'>
+          <query xmlns="aft:push_service" query_type="add">
+            <token type="1">a48ad8f8asd8a8df</token>
+          </query>
+        </iq>
+        ```
+
+- remove push token
+    + Request
+
+        ```xml
+        <iq type="set" id="asdfasdasd">
+          <query xmlns="aft:push_service" query_type="remove">
+            <token type="1">a48ad8f8asd8a8df</token>
+          </query>
+        </iq>
+        ```
+
+    + Response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/XXX' id='asdfasdasd' type='result'>
+          <query xmlns="aft:push_service" query_type="remove">
+            <token type="1">a48ad8f8asd8a8df</token>
+          </query>
+        </iq>
+        ```
