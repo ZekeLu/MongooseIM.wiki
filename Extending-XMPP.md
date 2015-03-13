@@ -557,3 +557,38 @@ It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/
           </query>
         </iq>
         ```
+        
+### MMS
+- download
+    + Request
+
+        ```xml
+        <iq type="get" id="2115763">
+            <query xmlns="aft:mms" query_type="download" >8e13373a-46e8-40c4-8f18-dc2c9cf21223</query>
+        </iq>
+        ```
+
+    + Response
+
+        ```xml
+        <iq type="result" id="2115763">
+            <query xmlns="aft:mms" query_type="download" >https://xxx.aft.s3.amazonaws.com/8e13373a-46e8-40c4-8f18-dc2c9cf21223?AWSAccessKeyId=AKIAIQJNLH5YIBB3LV4Q&amp;Signature=yXTcTAfMstsIQzN5Opx5xGM9ur8%3D&amp;Expires=1426237616</query>
+        </iq>
+        ```
+
+- upload
+    + Request
+
+        ```xml
+        <iq type="get" id="2115763">
+            <query xmlns="aft:mms" query_type="upload"></query>
+        </iq>
+        ```
+
+    + Response
+
+        ```xml
+        <iq type="result" id="2115763">
+            <query xmlns="aft:mms" query_type="upload">8e13373a-46e8-40c4-8f18-dc2c9cf21223</query>
+        </iq>
+        ```
