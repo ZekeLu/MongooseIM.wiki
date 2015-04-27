@@ -319,6 +319,29 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 </iq>
 ```
 
+## Get jid, nickname, photo, phone by phone, nickname 
+* Request( XEP-0055 )
+```xml
+<iq to="vjud.54.255.140.120" id="2224356" type="set">
+    <query xmlns="jabber:iq:search">
+        <x xmlns="jabber:x:data" search_ID_type="nick"/"phone_2" type="aft_submit">
+           {"key":"xxx"}
+        </x>
+    </query>
+</iq>
+```
+
+* Response
+```xml
+<iq to="vjud.54.255.140.120" id="2224356" type="result">
+    <query xmlns="jabber:iq:search">
+        <x xmlns="jabber:x:data" search_ID_type="nick"/"phone_2" type="aft_submit">
+	[{"jid":"xxx", "nickname":"xxx", "photo":"xxx", "phone":"xxx"},
+         {"jid":"xxx", "nickname":"xxx", "photo":"xxx", "phone":"xxx"}, ...]
+        </x>
+    </query>
+</iq>
+```
 
 ## Private Mode
 - get private mode status
