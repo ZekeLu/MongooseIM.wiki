@@ -725,28 +725,6 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 
 **Note**:"40" in response is project id.
 
-
-### add member.
-* Request:
-```xml
-<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
-    <project xmlns="aft:project"  type="add_member">
-      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] } 
-    </project>
-</iq>
-```
-
-* Response:
-```xml
-<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
-    <project xmlns="aft:project"  type="add_member">
-      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] }
-    </project>
-</iq>
-```
-
-**Note**:"40" in request and response is project id.
-
 ### add member.
 * Request:
 ```xml
