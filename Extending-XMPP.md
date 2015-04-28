@@ -619,3 +619,213 @@ It gets most of its ideas from [XEP-0077: In-Band Registration](http://xmpp.org/
         
 ### MMS
 Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue/mmserl/wiki/mmserl)
+
+
+
+## Project
+
+### get template.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="get">
+    <project xmlns="aft:project" type="list_template">
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.156/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project" type="list_template">
+        {"template": [{"id":"xx", "name":"xxx"}, {"id":"xx", "name":"xxx"}]}
+    </project>
+```
+
+**Note**:default template id=0, name=default.
+
+
+### create project.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
+    <project xmlns="aft:project"  type="create">
+      {"name": "xxx", "template":"0"}
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project"  type="create">
+      {"id":"project_id","name": "xxx"}
+    </project>
+</iq>
+```
+
+**Note**:project_id is generate by server.
+
+
+### get project.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="get">
+    <project xmlns="aft:project" type="list_project">
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.156/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project" type="list_project">
+        [{"id":"xxx", "name":"xxx"}, {"id":"xxx", "name":"xxx"}]
+    </project>
+</iq>
+```
+
+
+### finish project.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
+    <project xmlns="aft:project"  type="finish">
+      {"project": "40"}
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project"  type="finish">
+       {"project": "40"}
+    </project>
+</iq>
+```
+
+### get job that can add by self.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="get">
+    <project xmlns="aft:project"  type="list_children_jobs">
+      {"project":"40"}
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project"  type="list_children_jobs">
+      {"40":[{"job_id":"123", "job_name":"xxx"}, {"job_id":"356", "job_name":"xxx"} ]}
+    </project>
+</iq>
+```
+
+**Note**:"40" in response is project id.
+
+
+### add member.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
+    <project xmlns="aft:project"  type="add_member">
+      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] } 
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project"  type="add_member">
+      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] }
+    </project>
+</iq>
+```
+
+**Note**:"40" in request and response is project id.
+
+### add member.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
+    <project xmlns="aft:project"  type="add_member">
+      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] } 
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project"  type="add_member">
+      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] }
+    </project>
+</iq>
+```
+
+* Push:
+```xml
+<message from="40@192.168.1.164" type="chat" xml:lang="en" to="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim">
+     <sys xmlns="aft:project" projectid="1" type="add_member">
+	[{"jid_id":"xxx", "name":"xxx"}, {"jid_id":"xxx", "name":"xxx"}, ...]
+     </sys>
+</message>
+```
+
+**Note**:"40" in request and response is project id.
+
+
+### delete member.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
+    <project xmlns="aft:project"  type="delete_member">
+      {"project":"40", "jid":"xxx"}
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project"  type="delete_member">
+      {"project":"40", "jid":"xxx"}
+    </project>
+</iq>
+```
+
+* Push:
+```xml
+<message from="40@192.168.1.164" type="chat" xml:lang="en" to="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim">
+     <sys xmlns="aft:project" projectid="40" type="delete_member">
+	{"jid":"xxx", "jid":"xxx", ...}
+     </sys>
+</message>
+```
+
+**Note**:delete now only support one by one.
+
+
+### get member.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="get">
+    <project xmlns="aft.project"  type="list_member">
+      {"project":"40"}
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft.project"  type="get_member">
+       {"40":[{"jid":"xxx", "job_id":"xxx", "job_name":"xxx", "part":"领导班子"}]}
+    </project>
+</iq>
+```
+
+**Note**:"40" in response is projec id.
