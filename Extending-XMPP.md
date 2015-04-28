@@ -42,6 +42,12 @@
     <query xmlns="aft:groupchat" query_type="create_group" groupname="FirstGroup"></query>
 </iq>
 ```
+for project helper:
+```xml
+<iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
+    <query xmlns="aft:groupchat" query_type="create_group" groupname="FirstGroup" grouptype="1" project="1" status="1"></query>
+</iq>
+```
 
 - Response
 ```xml
@@ -51,7 +57,14 @@
 </query>
 </iq>
 ```
-
+for project helper:
+```xml
+<iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5a">
+<query xmlns="aft:groupchat" query_type="create_group">
+{"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost","type":"1",project:"1","status":"1"}
+</query>
+</iq>
+```
 ### 4. Add memebers to a group
 - Request
 ```xml
@@ -86,10 +99,25 @@
 </iq>
 ```
 
+for project helper:
+```xml
+<iq from="13412345678@localhost/caoyue-PC" id="2115763" type="set">
+   <query xmlns="aft:groupchat" query_type="group_member" groupname="FirstGroup" grouptype="1" project="1" status="1">
+   ["13411111111@localhost","13422222222@localhost"]</query>
+</iq>
+```
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="2115763">
 <query xmlns="aft:groupchat" master="13412345678@localhost" query_type="group_member" groupid="33" groupname="FirstGroup">
+[{"userjid":"13422222222@localhost","nickname":"n2"},{"userjid":"13411111111@localhost","nickname":"n1"}]</query>
+</iq>
+```
+
+for project helper:
+```xml
+<iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="2115763">
+<query xmlns="aft:groupchat" master="13412345678@localhost" query_type="group_member" groupid="33" groupname="FirstGroup" grouptype="1" project="1">
 [{"userjid":"13422222222@localhost","nickname":"n2"},{"userjid":"13411111111@localhost","nickname":"n1"}]</query>
 </iq>
 ```
@@ -214,6 +242,14 @@ It happens when a user quit a group or an owner remove members.
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
     <query xmlns="aft:groupchat" query_type="get_groupinfo" groupid="1">
 {"groupid":"1","groupname":"FirstGroup","master":"13412345678@localhost"}</query>
+</iq>
+```
+
+for project helper:
+```xml
+<iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
+    <query xmlns="aft:groupchat" query_type="get_groupinfo" groupid="1">
+{"groupid":"1","groupname":"FirstGroup","master":"13412345678@localhost","project":"1","grouptype":"1","status":"1"}</query>
 </iq>
 ```
 ### 11. Send message to a group
