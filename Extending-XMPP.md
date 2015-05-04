@@ -45,7 +45,7 @@
 for project helper:
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
-    <query xmlns="aft:groupchat" query_type="create_group" groupname="FirstGroup" grouptype="1" project="1" status="1"></query>
+    <query xmlns="aft:groupchat" query_type="create_group" groupname="FirstGroup" grouptype="1" project="1" ></query>
 </iq>
 ```
 
@@ -102,7 +102,7 @@ for project helper:
 for project helper:
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" id="2115763" type="set">
-   <query xmlns="aft:groupchat" query_type="group_member" groupname="FirstGroup" grouptype="1" project="1" status="1">
+   <query xmlns="aft:groupchat" query_type="group_member" groupname="FirstGroup" grouptype="1" project="1">
    ["13411111111@localhost","13422222222@localhost"]</query>
 </iq>
 ```
