@@ -27,4 +27,4 @@ Error Code  | Error Message
 
 Error Code  | Error Message
 ----------- | -------------
-12000       | 账号或密码错误 
+12000       | 
