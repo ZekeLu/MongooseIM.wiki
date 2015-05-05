@@ -4,20 +4,27 @@
 
 Error Code  | Error Message
 ----------- | -------------
-10000       | placeholder 
-10001       | placeholder 
+10000       | 数据库错误。
+10001       | IP被禁
 
 
 ## 11000-12000 (Account error)
 
 Error Code  | Error Message
 ----------- | -------------
-11000       | placeholder 
-11001       | placeholder 
+11000       | 获取验证码太频繁
+11001       | 手机号格式错误
+11002       | 注册次数太频繁
+11003       | 验证码错误
+11004       | 账号已存在
+11005       | 账号不存在
+11006       | 密码太弱
+11007       | 密码格式有问题
+11008       | 密码设置过期，重新获取验证码
+ 
 
 ## 12000-13000 (Roster error)
 
 Error Code  | Error Message
 ----------- | -------------
-12000       | placeholder 
-12001       | placeholder 
+12000       | 账号或密码错误 
