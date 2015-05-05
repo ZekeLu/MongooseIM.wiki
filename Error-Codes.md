@@ -29,4 +29,4 @@ Error Code  | Error Message
 
 Error Code  | Error Message
 ----------- | -------------
-12000       | 
+12000       | placeholder
