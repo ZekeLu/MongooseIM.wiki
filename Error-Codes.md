@@ -1,6 +1,6 @@
 # Error Codes
 
-## 10000-11000 (System error)
+## 10000-10999 (System error)
 
 Error Code  | Error Message
 ----------- | -------------
@@ -9,7 +9,7 @@ Error Code  | Error Message
 10002       | 服务器出错(逻辑错误)。
 
 
-## 11000-12000 (Account error)
+## 11000-11999 (Account error)
 
 Error Code  | Error Message
 ----------- | -------------
@@ -25,8 +25,15 @@ Error Code  | Error Message
 11009       | 昵称格式错误(为空或全为回车，空格)
  
 
-## 12000-13000 (Roster error)
+## 12000-12999 (Roster error)
 
 Error Code  | Error Message
 ----------- | -------------
 12000       | placeholder
+
+
+## 13000-13999 (project error)
+
+Error Code  | Error Message
+----------- | -------------
+13000       | 非法的模板
