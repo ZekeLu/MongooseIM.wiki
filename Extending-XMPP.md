@@ -641,7 +641,26 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
     </project>
 ```
 
-**Note**:default template id=0, name=default.
+
+### get structure.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="get">
+    <project xmlns="aft:project" type="get_structure">
+        {"template":"40"}
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.156/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project" type="get_structure">
+        [{"id":"1", "name":"项目经理", "left":"1", "right":"20", "part":"领导班子"}, ... ,]
+    </project>
+```
+
+**Note**: id '1' is job id.
 
 
 ### create project.
@@ -649,7 +668,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 ```xml
 <iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
     <project xmlns="aft:project"  type="create">
-      {"name": "xxx", "template":"0"}
+      {"name": "星河丹堤", "template":"1", "job":"1"}
     </project>
 </iq>
 ```
@@ -658,7 +677,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 ```xml
 <iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
     <project xmlns="aft:project"  type="create">
-      {"id":"project_id","name": "xxx"}
+      {"id":"project_id","name": "星河丹堤", "job":"1", "part":"领导班子"}
     </project>
 </iq>
 ```
@@ -725,12 +744,40 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 
 **Note**:"40" in response is project id.
 
+
+### add custom job.
+* Request:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
+    <project xmlns="aft:project"  type="add_job">
+       {"project":"40", "parent_job_id":"277", "job_name":"安装主任", "part":"领导班子"} 
+    </project>
+</iq>
+```
+
+* Response:
+```xml
+<iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
+    <project xmlns="aft:project"  type="add_job">
+      {"project":"40", "parent_job_id":"277", "job_name":"安装主任", "part":"领导班子"}
+    </project>
+</iq>
+```
+
+* Push:(client should get new structure after receive this message)
+```xml
+<message from="40@192.168.1.164" type="chat" xml:lang="en" to="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim">
+     <sys xmlns="aft:project" projectid="40" type="add_job">
+     </sys>
+</message>
+```
+
 ### add member.
 * Request:
 ```xml
 <iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="set">
     <project xmlns="aft:project"  type="add_member">
-      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] } 
+      {"40": [{"job_id":"123", "job_name":"生产经理", "jid":"xxx", "part":"领导班子"}, ... ] } 
     </project>
 </iq>
 ```
@@ -739,7 +786,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 ```xml
 <iq from="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim" id="5244001" type="result">
     <project xmlns="aft:project"  type="add_member">
-      {"40": [{"job_id":"123", "job_name":"xxx", "jid":"xxx"}, {"job_id":"234", "job_name":"xxx", "jid":"xxx"} ] }
+      {"40": [{"job_id":"123", "job_name":"生产经理", "jid":"xxx", "part":"领导班子"}, ... ] }
     </project>
 </iq>
 ```
@@ -747,8 +794,8 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 * Push:
 ```xml
 <message from="40@192.168.1.164" type="chat" xml:lang="en" to="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim">
-     <sys xmlns="aft:project" projectid="1" type="add_member">
-	[{"jid_id":"xxx", "name":"xxx"}, {"jid_id":"xxx", "name":"xxx"}, ...]
+     <sys xmlns="aft:project" projectid="40" type="add_job">
+         [{"job_id":"123", "job_name":"生产经理", "jid":"xxx", "part":"领导班子"}, ... ]
      </sys>
 </message>
 ```
