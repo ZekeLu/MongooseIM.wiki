@@ -764,7 +764,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 </iq>
 ```
 
-* Push:(client should get new structure after receive this message)
+* Push:(client should get new structure after receiving this message)
 ```xml
 <message from="40@192.168.1.164" type="chat" xml:lang="en" to="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim">
      <sys xmlns="aft:project" projectid="40" type="add_job">
