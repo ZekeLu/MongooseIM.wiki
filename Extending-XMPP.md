@@ -854,3 +854,109 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 ```
 
 **Note**:"40" in response is projec id.
+
+### File Library
+1. add folder
+- request
+
+    ```xml
+    <iq type="set" id="aad5ba">
+        <query xmlns="aft:library" query_type="add_folder">
+            <folder parent="1" name="test_name" description="test desc"></folder>
+        </query>
+    </iq>
+    ```
+- response
+
+    ```xml
+    <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/42898906971432804539156986' id='aad5ba' type='result'>
+        <folder id='14' parent='1' name='test_name' description='test desc' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'/>
+    </iq>
+    ```
+
+2. add root folder
+- request
+
+    ```xml
+    <iq type="set" id="aad5ba">
+        <query xmlns="aft:library" query_type="add_root_folder">
+            <folder project="1" name="test_name" description="test desc"></folder>
+        </query>
+    </iq>
+    ```
+- response
+
+    ```xml
+    <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/26117222891432807565688500' id='aad5ba' type='result'>
+        <query xmlns='aft:library' query_type='add_root_folder'>
+            <folder id='16' project='1' name='test_nam1e' description='test desc' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'/>
+        </query>
+    </iq>
+    ```
+3. list folder (view)
+- request
+
+    ```xml
+    <iq type="set" id="aad5ba">
+        <query xmlns="aft:library" query_type="list_folders_view">
+            <folder project="1"></folder>
+        </query>
+    </iq> 
+    ```
+
+-response
+
+    ```xml
+    <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/10734687461432809428258229' id='aad5ba' type='result'>
+        <query xmlns='aft:library' query_type='list_folders_view'>
+            <folder id='1' name='test1' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' created_at='1432664050'/>
+            <folder id='2' name='test2' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' created_at='1432664540'/>
+            <folder id='3' name='test3' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' created_at='1432664598'/>
+        </query>
+    </iq>
+    ```
+
+4. list folder (add)
+- request
+
+    ```xml
+    <iq type="set" id="aad5ba">
+        <query xmlns="aft:library" query_type="list_folders_add">
+            <folder project="1"></folder>
+        </query>
+    </iq> 
+    ```
+
+-response
+
+    ```xml
+    <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/10734687461432809428258229' id='aad5ba' type='result'>
+        <query xmlns='aft:library' query_type='list_folders_add'>
+            <folder id='1' name='test1' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' created_at='1432664050'/>
+            <folder id='2' name='test2' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' created_at='1432664540'/>
+            <folder id='3' name='test3' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' created_at='1432664598'/>
+        </query>
+    </iq>
+    ```
+
+4. list files
+- request
+
+    ```xml
+    <iq type="set" id="aad5ba">
+        <query xmlns="aft:library" query_type="list_files">
+            <file folder="1"></file>
+        </query>
+    </iq> 
+    ```
+
+-response
+
+    ```xml
+    <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/5346767771432810259603853' id='aad5ba' type='result'>
+        <query xmlns='aft:library' query_type='list_files'>
+            <file id='1' uid='adfadfadfa' name='test_file' version='1' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' uploaded_at='1432810387'/>
+            <file id='2' uid='adfadfadfa' name='test_file2' version='1' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' uploaded_at='1432810409'/>
+        </query>
+    </iq>
+    ```
