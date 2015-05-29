@@ -939,7 +939,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
         </iq>
         ```
 
-4. list files
+5. list files
     - request
 
         ```xml
@@ -959,4 +959,107 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
                 <file id='2' uid='adfadfadfa' name='test_file2' version='1' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' uploaded_at='1432810409'/>
             </query>
         </iq>
+        ```
+
+6. add file
+    - request
+
+        ```xml
+        <iq type="set" id="aad5ba">
+            <query xmlns="aft:library" query_type="add_file">
+                <file folder="1" uid="adfadfadf" name="test_file"></file>
+            </query>
+        </iq> 
+        ```
+
+    - response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/5488869681432883382786921' id='aad5ba' type='result'>
+            <query xmlns='aft:library' query_type='add_file'>
+                <file id='5' uid='adfadfadf' folder='1' name='test_file' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'/>
+            </query>
+        </iq>
+        ```
+7. add file version
+    - request
+
+        ```xml
+        <iq type="set" id="aad5ba">
+            <query xmlns="aft:library" query_type="add_file_version">
+                <file id="1" uid="adfadfadf" name="test_file"></file>
+            </query>
+        </iq> 
+        ```
+
+    - response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/5488869681432883382786921' id='aad5ba' type='result'>
+            <query xmlns='aft:library' query_type='add_file'>
+                <file id='5' uid='adfadfadf' folder='1' name='test_file' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'/>
+            </query>
+        </iq>
+        ```
+8. list file version
+    - request
+
+        ```xml
+        <iq type="set" id="aad5ba">
+            <query xmlns="aft:library" query_type="list_file_version">
+                <file id="1"></file>
+            </query>
+        </iq> 
+        ```
+
+    - response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/41493863881432887473210541' id='aad5ba' type='result'>
+            <query xmlns='aft:library' query_type='list_file_version'>
+                <file id='1' uid='adfadfadfa' folder='1' name='test_file' version='1' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' uploaded_at='1432810409'/>
+                <file id='1' uid='adfadfadf' folder='1' name='test_file' version='2' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' uploaded_at='1432810409'/>
+                <file id='1' uid='adfadfadf' folder='1' name='test_file' version='3' uploaded_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' uploaded_at='1432810409'/>
+            </query>
+        </iq>
+        ```
+9. add permission
+    - request
+
+        ```xml
+        <iq type="set" id="aad5ba">
+            <query xmlns="aft:library" query_type="add_permission">
+                <permission organization="5" folder="1"></permission>
+            </query>
+        </iq> 
+        ```
+
+    - response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/36834011491432890114298510' id='aad5ba' type='result'>
+            <query xmlns='aft:library' query_type='add_permission'>
+                <permission id='1' folder='1' organization='5' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'/>
+            </query>
+        </iq>        
+        ```
+10. remove permission
+    - request
+
+        ```xml
+        <iq type="set" id="aad5ba">
+            <query xmlns="aft:library" query_type="remove_permission">
+                <permission id="1"></permission>
+            </query>
+        </iq> 
+        ```
+
+    - response
+
+        ```xml
+        <iq from='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost' to='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost/36834011491432890114298510' id='aad5ba' type='result'>
+            <query xmlns='aft:library' query_type='add_permission'>
+                <permission id='1' folder='1' organization='5' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'/>
+            </query>
+        </iq>        
         ```
