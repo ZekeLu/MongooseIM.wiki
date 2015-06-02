@@ -897,7 +897,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
     - request
 
         ```xml
-        <iq type="set" id="aad5ba">
+        <iq type="get" id="aad5ba">
             <query xmlns="aft:library" query_type="list_folders_view">
                 <folder project="1"></folder>
             </query>
@@ -920,7 +920,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
     - request
 
         ```xml
-        <iq type="set" id="aad5ba">
+        <iq type="get" id="aad5ba">
             <query xmlns="aft:library" query_type="list_folders_add">
                 <folder project="1"></folder>
             </query>
@@ -943,7 +943,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
     - request
 
         ```xml
-        <iq type="set" id="aad5ba">
+        <iq type="get" id="aad5ba">
             <query xmlns="aft:library" query_type="list_files">
                 <file folder="1"></file>
             </query>
@@ -1005,7 +1005,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
     - request
 
         ```xml
-        <iq type="set" id="aad5ba">
+        <iq type="get" id="aad5ba">
             <query xmlns="aft:library" query_type="list_file_version">
                 <file id="1"></file>
             </query>
