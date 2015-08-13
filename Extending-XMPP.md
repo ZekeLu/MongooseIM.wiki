@@ -311,7 +311,7 @@ When it's a group chat message, the `to` attribute of the sent out message is th
 The time when the server receives this message. It MUST be expressed in UTC. The timestamp is added on the server and the client should not provide it.
 
 
-## Phone Search
+## Get JID by phone.
 * Request:
 ```xml
 <iq from="base@54.255.140.120/res" id="5244001" type="get">
