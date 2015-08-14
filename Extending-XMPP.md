@@ -235,19 +235,6 @@ It happens when a user quit a group or an owner remove members.
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"rename"}]</push>
 </message>
 ```
-#### set avatar for group
-- Request
-```xml
-<iq type="get" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="set_avatar" groupid="1" avatar="abasdna123b1b123b112b3"></query>
-</iq>
-```
-- Response
-```xml
-<iq from="13412345678@localhost" type="result" to="13412345678@localhost" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="set_avatar" groupid="1" avatar="abasdna123b1b123b112b3"></query>
-</iq>
-```
 
 ### 10. Get group info by groupid
 - Request
@@ -271,6 +258,36 @@ for project helper:
 {"groupid":"1","groupname":"FirstGroup","master":"13412345678@localhost","project":"1","grouptype":"1","status":"1"}</query>
 </iq>
 ```
+
+### project helper
+#### set avatar for group
+- Request
+```xml
+<iq type="get" id="aad5ba">
+    <query xmlns="aft:groupchat" query_type="set_avatar" groupid="1" avatar="abasdna123b1b123b112b3"></query>
+</iq>
+```
+- Response
+```xml
+<iq from="13412345678@localhost" type="result" to="13412345678@localhost" id="aad5ba">
+    <query xmlns="aft:groupchat" query_type="set_avatar" groupid="1" avatar="abasdna123b1b123b112b3"></query>
+</iq>
+```
+
+#### complete task
+- Request
+```xml
+<iq type="get" id="aad5ba">
+    <query xmlns="aft:groupchat" query_type="complete_task" groupid="1"></query>
+</iq>
+```
+- Response
+```xml
+<iq from="13412345678@localhost" type="result" to="13412345678@localhost" id="aad5ba">
+     <query xmlns="aft:groupchat" query_type="complete_task" groupid="1"></query>
+</iq>
+```
+
 ### 11. Send message to a group
 
 Refer to [the **Messages** section](#messages)
