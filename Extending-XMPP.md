@@ -13,9 +13,9 @@
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
     <query xmlns="aft:groupchat" query_type="get_groups">
-[{"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost"},
-{"groupid":"3","groupname":"FirstGroup","master":"13412345678@localhost"},
-{"groupid":"4","groupname":"FirstGroup","master":"13412345678@localhost"}]
+[{"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1"},
+{"groupid":"3","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1"},
+{"groupid":"4","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1"}]
 </query>
 </iq>
 ```
