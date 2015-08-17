@@ -1,7 +1,9 @@
 ## Groupchat
 
 ### 1. Get all groups
-
+status:
+1. default
+2. completed
 - Request
 ```xml
 <iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
