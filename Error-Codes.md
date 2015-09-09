@@ -76,3 +76,4 @@ Error Code  | Error Message
 Error Code  | Error Message
 ----------- | -------------
 16000       | 文件不存在
+16001       | 文件夹不存在
