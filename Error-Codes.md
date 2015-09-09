@@ -70,3 +70,9 @@ Error Code  | Error Message
 15103       | 用户不在请求的 project 中
 15104       | 用户没有该操作权限
 15105       | 请求参数错误
+
+## 16000-16999 (project library error)
+
+Error Code  | Error Message
+----------- | -------------
+16000       | 文件不存在
