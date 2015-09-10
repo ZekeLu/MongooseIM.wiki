@@ -155,7 +155,7 @@
 ```
 ####4.3用户发送群组图片信息：
 ```xml
-<message type="chat" to=“接受者jid”>
+<message type="chat" to=“群组id@host”>
 	<info xmlns="aft:message" id="768C9946-0914-4F48-8C80-EC330E870FBB" type="3" groupChat="1">
 		<picture fileName=“图片名称” aspectRatio=“图片宽/高” filePath=“下载用的fileid”/>
 	</info>
@@ -173,65 +173,34 @@
 ##5.位置消息：
 ####5.1用户发送普通的地理位置信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<latitude>70.123456</latitude>
-			<longitude>70.123456</longitude>
-		</additionMessage>
-	</body>
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>4</messageType>	
+<message type="chat" to=“对方jid”>
+	<info xmlns="aft:message" id="3C943ADE-E9F4-4C02-9097-DC40AFE8045B" type="4" groupChat="0">
+		<location longitude=“经度” latitude=“纬度”>详细地址描述</location>
+	</info>
 </message>
 ```
 ####5.2用户接收普通的地理位置信息：
 ```xml
-<message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<latitude>70.123456</latitude>
-			<longitude>70.123456</longitude>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>4</messageType>	
+<message xmlns="jabber:client" from=“发送者jid” to=“接收者jid” lang="" type="chat">
+	<info xmlns="aft:message" timestamp="2015-09-10T09:56:10Z" id="49905D6E-8E16-4A3C-A900-E7B76FDE6042" type=“4” groupChat=“0”>
+		<location longitude=“经度” latitude=“纬度”>详细地址描述</location>
+	</info>
 </message>
 ```
 ####5.3用户发送群组地理位置信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<latitude>70.123456</latitude>
-			<longitude>70.123456</longitude>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage>
-	</body>
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>4</messageType>	
+<message type="chat" to=“群组id@host”>
+	<info xmlns="aft:message" id="3C943ADE-E9F4-4C02-9097-DC40AFE8045B" type="4" groupChat="1">
+		<location longitude=“经度” latitude=“纬度”>详细地址描述</location>
+	</info>
 </message>
 ```
 ####5.4用户接收群组地理位置信息：
 ```xml
-<message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<latitude>70.123456</latitude>
-			<longitude>70.123456</longitude>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>4</messageType>	
+<message xmlns="jabber:client" from=“群组id@host” to=“接收者jid” lang="" type="chat">
+	<info xmlns="aft:message" timestamp="2015-09-10T09:56:10Z" id="49905D6E-8E16-4A3C-A900-E7B76FDE6042" type=“4” groupChat=“1”>
+		<location longitude=“经度” latitude=“纬度”>详细地址描述</location>
+		<sender>群组中发送这条消息的用户的jid</sender>
+	</info>
 </message>
 ```
