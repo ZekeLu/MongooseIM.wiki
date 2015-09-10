@@ -1,62 +1,36 @@
 ##1.文字消息：
 ####1.1用户发送普通文字消息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:messageaft:message”>
-			<messageText>文本消息内容</messageText>
-		</additionMessage>
-	</body>
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>0</messageType>	
+<message type="chat" to="对方jid">
+   <info xmlns="aft:message" id="3B74B811-C64A-495E-BD04-9EF94E5AD47F" type="0" groupChat="0">
+      <text>文本内容</text>
+   </info>
 </message>
 ```
 ####1.2用户接收普通文字消息：
 ```xml
-<message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<messageText>文本消息内容</messageText>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>0</messageType>	
+
+<message xmlns="jabber:client" from="发送方jid" to="接收方jid" lang="" type="chat">
+   <info xmlns="aft:message" timestamp="2015-09-10T09:22:26Z(世界标准UTC时间格式)" id="98336B80-BE0A-4CBA-B9F6-94DB644F37F2" type="0" groupChat="0">
+      <text>文本内容</text>
+   </info>
 </message>
 ```
 ####1.3用户发送群组聊天文字消息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<messageText>文本消息内容</messageText>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage>
-	</body>
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>0</messageType>	
+<message type="chat" to="群组id@host">
+   <info xmlns="aft:message" id="A77F93E8-3578-4A88-8A1B-CD8CADDF1314" type="0" groupChat="1">
+      <text>文本内容</text>
+   </info>
 </message>
 ```
 ####1.4用户接收群组文字消息：
 ```xml
-<message type="chat"  from=“2675f682760f4150a0124a8ac4ba0dd2@54.255.140.120” to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<messageText>文本消息内容</messageText>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>0</messageType>	
+<message xmlns="jabber:client" from="群组id@host" to="接收者jid" lang="" type="chat">
+   <info xmlns="aft:message" timestamp="2015-09-10T09:27:36Z(世界标准UTC时间格式)" id="04D582AF-6F49-456A-97B2-9BE282ED81E1" type="0" groupChat="1">
+      <text>文本内容</text>
+      <sender>群组中发送这条消息的用户的jid</sender>
+   </info>
 </message>
 ```
 ##2.语音消息：
