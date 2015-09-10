@@ -139,70 +139,35 @@
 ##4.图片消息：
 ####4.1用户发送普通图片信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<aspectRatio>4.76092</aspectRatio>
-		</additionMessage>
-	</body>
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>3</messageType>	
+<message type="chat" to=“接受者jid”>
+	<info xmlns="aft:message" id="768C9946-0914-4F48-8C80-EC330E870FBB" type="3" groupChat="0">
+		<picture fileName=“图片名称” aspectRatio=“图片宽/高” filePath=“下载用的fileid”/>
+	</info>
 </message>
 ```
 ####4.2用户接收普通图片信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<aspectRatio>4.76092</aspectRatio>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>3</messageType>	
+<message xmlns="jabber:client" from=“发送者jid” to=“接收者jid” lang="" type="chat">
+	<info xmlns="aft:message" timestamp="2015-09-10T09:56:10Z" id="49905D6E-8E16-4A3C-A900-E7B76FDE6042" type="3" groupChat="0">
+		<picture fileName="IMG_0098.JPG" aspectRatio="1.500586" filePath="a7d60fb4254245799798dc94904a9308"/>
+	</info>
 </message>
 ```
 ####4.3用户发送群组图片信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<aspectRatio>4.76092</aspectRatio>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage>
-	</body>
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>3</messageType>	
+<message type="chat" to=“接受者jid”>
+	<info xmlns="aft:message" id="768C9946-0914-4F48-8C80-EC330E870FBB" type="3" groupChat="1">
+		<picture fileName=“图片名称” aspectRatio=“图片宽/高” filePath=“下载用的fileid”/>
+	</info>
 </message>
 ```
 ####4.4用户接收群组图片信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<aspectRatio>4.76092</aspectRatio>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>3</messageType>	
+<message xmlns="jabber:client" from=“群组id@host” to=“接收者jid” lang="" type="chat">
+	<info xmlns="aft:message" timestamp="2015-09-10T09:56:10Z" id="49905D6E-8E16-4A3C-A900-E7B76FDE6042" type="3" groupChat=“1”>
+		<picture fileName="IMG_0098.JPG" aspectRatio="1.500586" filePath="a7d60fb4254245799798dc94904a9308"/>
+		<sender>群组中发送这条消息的用户的jid</sender>
+	</info>
 </message>
 ```
 ##5.位置消息：
