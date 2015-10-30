@@ -92,7 +92,7 @@ for project helper:
 - Push
 ```xml
 <message from="1@localhost" type="chat" push="true" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" master="13412345678@localhost" type="groupmember">
+     <push xmlns="aft:groupchat" groupid="1" groupname="FirstGroup" master="13412345678@localhost" type="groupmember" operator="adfadfadfadf@localhost">
 [{"userjid":"13422222222@localhost","nickname":"gnick2","action":"add"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"add"}]</push>
 </message>
@@ -133,7 +133,7 @@ for project helper:
 - Push
 ```xml
 <message from="33@localhost" type="chat" xml:lang="en" to="13412345678@localhost">
-     <push xmlns="aft:groupchat" groupid="33" groupname="FirstGroup" master="13412345678@localhost"  type="groupmember">
+     <push xmlns="aft:groupchat" groupid="33" groupname="FirstGroup" master="13412345678@localhost"  type="groupmember" operator="adfadfadfadf@localhost">
 [{"userjid":"13412345678@localhost","nickname":"gnick1","action":"add"},
 {"userjid":"13422222222@localhost","nickname":"gnick2","action":"add"},
 {"userjid":"13411111111@localhost","nickname":"gnick3","action":"add"}]</push>
