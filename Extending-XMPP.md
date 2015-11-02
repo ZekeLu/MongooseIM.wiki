@@ -6,15 +6,15 @@ status:
 2. completed
 - Request
 ```xml
-<iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="get_groups"></query>
+<iq type="get" id="aad5ba">
+    <query xmlns="aft:groupchat" query_type="get_groups" sinceid="1"></query>
 </iq>
 ```
 
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="get_groups">
+    <query xmlns="aft:groupchat" query_type="get_groups" sinceid="1">
 [{"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1","status":"1"},
 {"groupid":"3","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1","status":"1"},
 {"groupid":"4","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1","status":"1"}]
@@ -25,15 +25,15 @@ status:
 ### 2. Get members of a group by groupdId
 - Request
 ```xml
-<iq from="13412345678@localhost/caoyue-PC" type="get" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="get_members" groupid="1"></query>
+<iq type="get" id="aad5ba">
+    <query xmlns="aft:groupchat" query_type="get_members" groupid="1" sinceid="1"></query>
 </iq>
 ```
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
-<query xmlns="aft:groupchat" query_type="get_members" groupid="1">
-[{"userjid":"13411111111@localhost","nickname":"default"}]</query>
+<query xmlns="aft:groupchat" query_type="get_members" groupid="1" sinceid="1">
+[{id:"1","userjid":"13411111111@localhost","nickname":"default"}]</query>
 </iq>
 ```
 
@@ -46,13 +46,13 @@ grouptype:
 
 - Request
 ```xml
-<iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
+<iq type="set" id="aad5a">
     <query xmlns="aft:groupchat" query_type="create_group" groupname="FirstGroup" grouptype="1" project="1"></query>
 </iq>
 ```
 for project helper:
 ```xml
-<iq from="13412345678@localhost/caoyue-PC" type="set" id="aad5a">
+<iq type="set" id="aad5a">
     <query xmlns="aft:groupchat" query_type="create_group" groupname="FirstGroup" grouptype="1" project="1" ></query>
 </iq>
 ```
