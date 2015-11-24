@@ -4,17 +4,18 @@
 status:
 1. default
 2. completed
+leave `sinceid` blank to get the 1st page
 - Request
 ```xml
 <iq type="get" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="get_groups" sinceid="1"></query>
+    <query xmlns="aft:groupchat" query_type="get_groups" sinceid="1" count="50"></query>
 </iq>
 ```
 
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="get_groups" sinceid="1">
+    <query xmlns="aft:groupchat" query_type="get_groups" sinceid="1" count="50">
 [{"groupid":"2","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1","status":"1"},
 {"groupid":"3","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1","status":"1"},
 {"groupid":"4","groupname":"FirstGroup","master":"13412345678@localhost","avatar":"adfadfadf","project":"1","type":"1","status":"1"}]
@@ -24,15 +25,16 @@ status:
 
 ### 2. Get members of a group by groupdId
 - Request
+leave `sinceid` blank to get the 1st page
 ```xml
 <iq type="get" id="aad5ba">
-    <query xmlns="aft:groupchat" query_type="get_members" groupid="1" sinceid="1"></query>
+    <query xmlns="aft:groupchat" query_type="get_members" groupid="1" sinceid="1" count="50"></query>
 </iq>
 ```
 - Response
 ```xml
 <iq from="13412345678@localhost" type="result" to="13412345678@localhost/caoyue-PC" id="aad5ba">
-<query xmlns="aft:groupchat" query_type="get_members" groupid="1" sinceid="1">
+<query xmlns="aft:groupchat" query_type="get_members" groupid="1" sinceid="1" count="50">
 [{id:"1","userjid":"13411111111@localhost","nickname":"default"}]</query>
 </iq>
 ```
