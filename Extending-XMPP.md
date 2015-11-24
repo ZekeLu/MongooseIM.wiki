@@ -3,8 +3,9 @@
 ### 1. Get all groups
 status:
 1. default
-2. completed
-leave `sinceid` blank to get the 1st page
+2. completed  
+
+  leave `sinceid` blank to get the 1st page
 - Request
 ```xml
 <iq type="get" id="aad5ba">
@@ -24,8 +25,9 @@ leave `sinceid` blank to get the 1st page
 ```
 
 ### 2. Get members of a group by groupdId
-- Request
-leave `sinceid` blank to get the 1st page
+- Request  
+
+  leave `sinceid` blank to get the 1st page
 ```xml
 <iq type="get" id="aad5ba">
     <query xmlns="aft:groupchat" query_type="get_members" groupid="1" sinceid="1" count="50"></query>
