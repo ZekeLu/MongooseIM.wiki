@@ -70,70 +70,35 @@
 ##3.视频消息：
 ####3.1用户发送普通的视频文件消息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<timeLength>1.000000001</timeLength>
-		</additionMessage>
-	</body>
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>2</messageType>	
+<message xmlns="jabber:client" from=“发送者jid” to=“接收者jid” lang="" type="chat">
+    <info xmlns="aft:message" timestamp="2015-09-10T09:56:10Z" id="49905D6E-8E16-4A3C-A900-E7B76FDE6042" type="5" groupChat="0">
+        <video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+    </info>
 </message>
 ```
 ####3.2用户接收普通的视频文件消息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<timeLength>1.000000001</timeLength>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>0</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>2</messageType>	
+<message xmlns="jabber:client" from=“发送者jid” to=“接受者jid” lang="" type="chat">
+	<info xmlns="aft:message" timestamp="2015-09-10T09:42:55Z" id="61F888ED-F94C-426A-B2B3-FA8634F4165C" type="5" groupChat="0">
+		<video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+	</info>
 </message>
 ```
 ####3.3用户发送群组视频文件信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<timeLength>1.000000001</timeLength>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage >
-	</body>
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>2</messageType>	
+<message type="chat" to=“群组id@host“>
+	<info xmlns="aft:message" id="0FFD5467-F251-4ADD-8D67-200755F122B4" type="5" groupChat="1">
+		<video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+	</info>
 </message>
 ```
 ####3.4用户接收群组视频文件信息：
 ```xml
-<message type="chat" to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120"  to="2675f682-760f4150a0124a8ac4ba0dd2@54.255.140.120">
-	<body>
-		<messageID>字符串</messageID>
-		<additionMessage xmls=“aft:message”>
-			<fileName>文件名称</fileName>
-			<filePath>文件下载路径</filePath>
-			<timeLength>1.000000001</timeLength>
-			<groupUserJid>123456789@localhost.com</groupUserJid>
-		</additionMessage>
-	</body>
-	<timestamp>世界标准UTC时间格式</timestamp> 
-	<isGroupChat>1</isGroupChat>
-	<isPrivate>0/1</isPrivate>
-	<messageType>2</messageType>	
+<message xmlns="jabber:client" from=“群组id@host” to=“接受者jid” lang="" type="chat">
+    <info xmlns="aft:message" timestamp="2015-09-10T09:42:55Z" id="61F888ED-F94C-426A-B2B3-FA8634F4165C" type="5" groupChat="1">
+        <video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+	<sender>群组中发送这条消息的用户的jid</sender>
+    </info>
 </message>
 ```
 ##4.图片消息：
