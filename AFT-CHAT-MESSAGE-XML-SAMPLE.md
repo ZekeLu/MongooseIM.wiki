@@ -71,24 +71,24 @@
 ####3.1用户发送普通的视频文件消息：
 ```xml
 <message xmlns="jabber:client" from=“发送者jid” to=“接收者jid” lang="" type="chat">
-    <info xmlns="aft:message" timestamp="2015-09-10T09:56:10Z" id="49905D6E-8E16-4A3C-A900-E7B76FDE6042" type="5" groupChat="0">
-        <video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+    <info xmlns="aft:message" timestamp="2015-09-10T09:56:10Z" id="49905D6E-8E16-4A3C-A900-E7B76FDE6042" type="2" groupChat="0">
+        <video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="2.8M">视频文件缩略图的base64编码</video>
     </info>
 </message>
 ```
 ####3.2用户接收普通的视频文件消息：
 ```xml
 <message xmlns="jabber:client" from=“发送者jid” to=“接受者jid” lang="" type="chat">
-	<info xmlns="aft:message" timestamp="2015-09-10T09:42:55Z" id="61F888ED-F94C-426A-B2B3-FA8634F4165C" type="5" groupChat="0">
-		<video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+	<info xmlns="aft:message" timestamp="2015-09-10T09:42:55Z" id="61F888ED-F94C-426A-B2B3-FA8634F4165C" type="2" groupChat="0">
+		<video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="2.8M">视频文件缩略图的base64编码</video>
 	</info>
 </message>
 ```
 ####3.3用户发送群组视频文件信息：
 ```xml
 <message type="chat" to=“群组id@host“>
-	<info xmlns="aft:message" id="0FFD5467-F251-4ADD-8D67-200755F122B4" type="5" groupChat="1">
-		<video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+	<info xmlns="aft:message" id="0FFD5467-F251-4ADD-8D67-200755F122B4" type="2" groupChat="1">
+		<video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="2.8M">视频文件缩略图的base64编码</video>
 	</info>
 </message>
 ```
@@ -96,7 +96,7 @@
 ```xml
 <message xmlns="jabber:client" from=“群组id@host” to=“接受者jid” lang="" type="chat">
     <info xmlns="aft:message" timestamp="2015-09-10T09:42:55Z" id="61F888ED-F94C-426A-B2B3-FA8634F4165C" type="5" groupChat="1">
-        <video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="1024" thumbnail="a7d60fb4254245799798dc94904a9308"/>
+        <video fileName=“视频文件名称.mp4" timeLength="100" filePath="a7d60fb4254245799798dc94904a9308" fileSize="2.8M">视频文件缩略图的base64编码</video>
 	<sender>群组中发送这条消息的用户的jid</sender>
     </info>
 </message>
