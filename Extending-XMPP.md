@@ -358,7 +358,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 ```xml
 <iq from="base@54.255.140.120/res" id="5244001" type="get">
     <search xmlns="aft:search-phone" search_type="contact_phone_list">
-        13837125213,13598032758,15041129527,...
+        +8613837125213,+8613598032758,+8615041129527,...
     </search>
 </iq>
 ```
@@ -367,7 +367,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 ```xml
 <iq xmlns="jabber:client" from="baseJID@54.255.140.120" to="baseJID@54.255.140.120/Res" type="result" id="5244001">
     <search xmlns="aft:search-phone" search_type="contact_phone_list">
-        {"people":[{"13837125213":"uuid@54.255.140.120"},{"15041129527":"uuid@54.255.140.120"}]}
+        {"people":[{"+8613837125213":"uuid@54.255.140.120"},{"+8615041129527":"uuid@54.255.140.120"}]}
     </search>
 </iq>
 ```
