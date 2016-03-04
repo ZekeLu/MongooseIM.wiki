@@ -42,11 +42,10 @@ status:
 ```
 
 ### 3. Create a group
-grouptype:
-1. normal
-2. task
-3. event
-4. file transfer
+grouptype:  
+1. normal  
+2. task  
+3. event  
 
 - Request
 ```xml
