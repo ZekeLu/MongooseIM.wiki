@@ -14,6 +14,8 @@ Index
 
 7. [Camera](#camera)
 
+8. [Bo Authorize](#bo-authorize)
+
 ----------------------------------
 
 
@@ -1134,5 +1136,28 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
                 "password": "abcdf",
                 "description": ""
             }]</query>
+        </iq>
+        ```
+
+# Bo Authorize
++ get token
+    - request
+
+        ```xml
+        <iq type="get" id="aad5ba">
+            <query xmlns="aft:bo_authorize" query_type="get"></query>
+        </iq>
+        ```
+
+    - response
+
+        ```xml
+        <iq id='aad5ba' type='result'>
+            <query xmlns='aft:bo_authorize' query_type='get'>
+                {
+                    "token":"e2e6f5285adfc8d6e1c7cdeea55366",
+                    "expired":"1461751932"
+                }
+            </query>
         </iq>
         ```
