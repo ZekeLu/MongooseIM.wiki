@@ -389,7 +389,7 @@ The time when the server receives this message. It MUST be expressed in UTC. The
 <iq to="vjud.54.255.140.120" id="2224356" type="result">
     <query xmlns="jabber:iq:search">
         <x xmlns="jabber:x:data" search_ID_type="nick"/"phone_2" type="aft_submit">
-	[{"jid":"xxx", "nickname":"xxx", "photo":"xxx", "phone":"xxx"},
+    [{"jid":"xxx", "nickname":"xxx", "photo":"xxx", "phone":"xxx"},
          {"jid":"xxx", "nickname":"xxx", "photo":"xxx", "phone":"xxx"}, ...]
         </x>
     </query>
@@ -843,7 +843,7 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
 ```xml
 <message from="40@192.168.1.164" type="chat" xml:lang="en" to="2eef0b948af444ffb50223c485cae10b@192.168.1.162/Gajim">
      <sys xmlns="aft:project" projectid="40" type="delete_member">
-	{"jid":"xxx", "jid":"xxx", ...}
+    {"jid":"xxx", "jid":"xxx", ...}
      </sys>
 </message>
 ```
@@ -1079,4 +1079,41 @@ Move to [https://github.com/caoyue/mmserl/wiki/mmserl](https://github.com/caoyue
                 <permission id='1' folder='1' organization='5' created_by='4d3b9a253dfb4bf4ac316e08f76b08ff@localhost'/>
             </query>
         </iq>        
+        ```
+
+# Camera
+- get camera list
+    
+    + request
+
+        ```xml
+        <iq type="get" id="aad5ba">
+            <query xmlns="aft:camera" query_type="list" project="1">
+            </query>
+        </iq>
+        ```
+
+    + response
+
+        ```xml
+        <iq id='aad5ba' type='result'>
+            <query xmlns='aft:camera' query_type='list' project='1'>
+            [{
+                "id": "1",
+                "project_id": "1",
+                "ip": "123.111.111.111",
+                "port": "1234",
+                "username": "abcde",
+                "password": "abcdf",
+                "description": ""
+            }, {
+                "id": "2",
+                "project_id": "1",
+                "ip": "124.111.111.111",
+                "port": "1234",
+                "username": "abcde",
+                "password": "abcdf",
+                "description": ""
+            }]</query>
+        </iq>
         ```
