@@ -18,13 +18,13 @@
             "jobs":[  
                 {  
                     "name":"test_job1",
-                    "lft":1,
-                    "rgt":16,
-                    "depth":1,
-                    "project":1,
+                    "lft":"1",
+                    "rgt":"16",
+                    "depth":"1",
+                    "project":"1",
                     "department":"depart_name",
-                    "department_level":1,
-                    "department_id":1,
+                    "department_level":"1",
+                    "department_id":"1",
                     "users":[  
                         "+8613411111111",
                         "+8613422222222"
@@ -32,13 +32,13 @@
                 },
                 {  
                     "name":"test_job2",
-                    "lft":2,
-                    "rgt":15,
-                    "depth":2,
-                    "project":1,
+                    "lft":"2",
+                    "rgt":"15",
+                    "depth":"2",
+                    "project":"1",
                     "department":"depart_name2",
-                    "department_level":2,
-                    "department_id":2,
+                    "department_level":"2",
+                    "department_id":"2",
                     "users":[  
                         "+8613433333333",
                         "+8613444444444"
