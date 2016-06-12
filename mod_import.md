@@ -3,7 +3,8 @@
         post data to http://domain:8082/import
     + headers
         + `Content-Type: application/json`
-        + `token: {upload_secret}`
+        + `token: ${upload_secret}`  
+            `${upload_secret}` means your `upload_secret` setting in MongooseIM config
     + body
 
         ```json
