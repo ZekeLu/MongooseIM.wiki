@@ -11,7 +11,7 @@
         {  
             "project":{  
                 "name":"测试项目",
-                "admin":"+8613211111111",
+                "admin": {"phone":"+8613411111111", "name": "test_name"},
                 "city":"101280601",
                 "background":"1bbbec57b4164a6d904b37d65e11d07b",
                 "work_url":"{\"attendance\": \"http://127.0.0.1:8081/Attendance.html\",\"qrcode\": \"http://127.0.0.1:61/Qrcode/Create\"}"
@@ -33,7 +33,7 @@
                     "department_level":"1",
                     "department_id":"1",
                     "users":[  
-                        "+8613211111111"
+                        {"phone":"+8613411111111", "name": "test_name"}
                     ]
                 },
                 {  
@@ -45,7 +45,7 @@
                     "department_level":"2",
                     "department_id":"2",
                     "users":[  
-                        "+8613222222222"
+                        {"phone":"+8613411111111", "name": "test_name"}
                     ]
                 },
                 {  
@@ -57,7 +57,7 @@
                     "department_level":"2",
                     "department_id":"3",
                     "users":[  
-                        "+8613233333333"
+                        {"phone":"+8613411111111", "name": "test_name"}
                     ]
                 },
                 {  
@@ -69,7 +69,7 @@
                     "department_level":"2",
                     "department_id":"2",
                     "users":[  
-                        "+8613244444444"
+                        {"phone":"+8613411111111", "name": "test_name"}
                     ]
                 }
             ]
