@@ -76,7 +76,7 @@
         }
         ```
 
-        + you must upload background image to OSS use `mmserl` and then give the id value to project `background`
+        + you must upload background image to OSS use `mmserl` and then give the id value to project `background` (type=3)
         + job left and right value base on [MPTT](https://www.sitepoint.com/hierarchical-data-database-2/)
        
 
