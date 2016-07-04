@@ -83,3 +83,33 @@
     + return
         - status code `200` and message `done!` means success
         - otherwise means failed
+- append
+    + method  
+        post data to `http://domain:8082/import`
+    + headers
+        + `Content-Type: application/json`
+        + `token: ${upload_secret}`  
+            `${upload_secret}` means your `upload_secret` setting in MongooseIM config
+        + `is_append: 1`
+    + body
+
+        ```json
+        [{
+            "project_id":"1",
+            "organization": "143",
+            "user":
+            {
+                "name": "test",
+                "phone": "+8613411111111"
+            }
+        },
+        {
+            "project_id":"1",
+            "organization": "143",
+            "user":
+            {
+                "name": "test",
+                "phone": "+8613411111111"
+            }
+        }]
+        ```
